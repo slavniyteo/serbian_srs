@@ -1,0 +1,99 @@
+id: u00.l01
+title: Приветствия
+
+words:
+  - id: w.zdravo
+    sr: zdravo
+    ru: привет
+    alt_ru: [здравствуй, здравствуйте, пока]
+    pos: part
+    emoji: 👋
+    note: Универсальное приветствие — говорят и при встрече, и при прощании.
+  - id: w.dobar_dan
+    sr: dobar dan
+    ru: добрый день
+    alt_ru: [здравствуйте]
+    pos: phrase
+    emoji: ☀️
+  - id: w.dobro_jutro
+    sr: dobro jutro
+    ru: доброе утро
+    alt_ru: [с добрым утром]
+    pos: phrase
+    emoji: 🌅
+  - id: w.dobro_vece
+    sr: dobro veče
+    ru: добрый вечер
+    pos: phrase
+    emoji: 🌆
+    note: В сербском «veče» (вечер) среднего рода, поэтому «dobro veče».
+  - id: w.laku_noc
+    sr: laku noć
+    ru: спокойной ночи
+    alt_ru: [доброй ночи]
+    pos: phrase
+    emoji: 🌙
+  - id: w.dovidjenja
+    sr: doviđenja
+    ru: до свидания
+    pos: part
+    emoji: 👋
+  - id: w.hvala
+    sr: hvala
+    ru: спасибо
+    alt_ru: [благодарю]
+    pos: part
+    emoji: 🙏
+  - id: w.molim
+    sr: molim
+    ru: пожалуйста
+    alt_ru: [прошу]
+    pos: verb
+    emoji: 🙂
+    note: И ответ на «hvala», и вежливое «прошу» / «что вы сказали?».
+
+sentences:
+  - id: s.u00.l01.01
+    sr: Dobro jutro, Marko!
+    ru: Доброе утро, Марко!
+    alt_ru: [С добрым утром, Марко!]
+  - id: s.u00.l01.02
+    sr: Dobar dan, Ana!
+    ru: Добрый день, Ана!
+    alt_ru: [Здравствуйте, Ана!]
+  - id: s.u00.l01.03
+    sr: Dobro veče! Hvala, molim!
+    ru: Добрый вечер! Спасибо, пожалуйста!
+  - id: s.u00.l01.04
+    sr: Hvala, doviđenja!
+    ru: Спасибо, до свидания!
+    alt_sr: [Doviđenja, hvala!]
+  - id: s.u00.l01.05
+    sr: Zdravo, Ana! Laku noć!
+    ru: Привет, Ана! Спокойной ночи!
+    alt_ru:
+      [Здравствуй, Ана! Спокойной ночи!, Пока, Ана! Спокойной ночи!, Привет, Ана! Доброй ночи!]
+
+names: [Marko, Ana]
+
+exercises:
+  - id: x.u00.l01.01
+    type: fill_blank
+    sr: Dobro ___, Marko!
+    ru: Доброе утро, Марко!
+    options: [jutro, dan, noć]
+    answer: jutro
+    explain: '«jutro» среднего рода → «dobro jutro». Для «dan» нужно «dobar dan», а для «noć» — «laku noć».'
+  - id: x.u00.l01.02
+    type: fill_blank
+    sr: ___ veče, Ana!
+    ru: Добрый вечер, Ана!
+    options: [Dobro, Dobar, Laku]
+    answer: Dobro
+    explain: 'В сербском слово «veče» (вечер) среднего рода, поэтому «Dobro veče».'
+  - id: x.u00.l01.03
+    type: choose
+    prompt: Как вежливо ответить на «Hvala!»?
+    options: [Molim., Laku noć., Dobro jutro.]
+    answer: Molim.
+    explain: '«Molim» — стандартный ответ «пожалуйста» на «спасибо».'

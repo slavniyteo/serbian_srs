@@ -1,0 +1,119 @@
+id: u01.l01
+title: Глагол biti
+
+words:
+  - id: w.on
+    sr: on
+    ru: он
+    pos: pron
+    gender: m
+    emoji: 👨
+  - id: w.ona
+    sr: ona
+    ru: она
+    pos: pron
+    gender: f
+    emoji: 👩
+  - id: w.mi_smo
+    sr: mi smo
+    ru: мы
+    alt_ru: [мы есть]
+    pos: phrase
+    emoji: 👥
+    note: 'Местоимение «mi» (мы) со связкой «smo».'
+  - id: w.vi_ste
+    sr: vi ste
+    ru: вы
+    alt_ru: [вы есть]
+    pos: phrase
+    emoji: 🫡
+    note: 'Местоимение «vi» (вы / вежливое Вы) со связкой «ste».'
+  - id: w.oni_su
+    sr: oni su
+    ru: они
+    alt_ru: [они есть]
+    pos: phrase
+    emoji: 👨‍👩‍👧
+    note: 'Местоимение «oni» (они) со связкой «su».'
+  - id: w.rus
+    sr: Rus
+    ru: русский
+    alt_ru: [россиянин]
+    pos: noun
+    gender: m
+    emoji: 🇷🇺
+    note: Национальности в сербском пишутся с заглавной буквы.
+  - id: w.ruskinja
+    sr: Ruskinja
+    ru: русская
+    alt_ru: [россиянка]
+    pos: noun
+    gender: f
+    emoji: 🇷🇺
+  - id: w.srbin
+    sr: Srbin
+    ru: серб
+    pos: noun
+    gender: m
+    emoji: 🇷🇸
+  - id: w.srpkinja
+    sr: Srpkinja
+    ru: сербка
+    pos: noun
+    gender: f
+    emoji: 🇷🇸
+    note: Обрати внимание на написание «Srpkinja» (b оглушается в p перед k).
+  - id: w.ovde
+    sr: ovde
+    ru: здесь
+    alt_ru: [тут]
+    pos: adv
+    emoji: 📍
+
+sentences:
+  - id: s.u01.l01.01
+    sr: Ja sam Ruskinja, a on je Srbin.
+    ru: Я русская, а он серб.
+    alt_sr: [Ruskinja sam, a on je Srbin.]
+  - id: s.u01.l01.02
+    sr: Ti si Rus, a ona je Srpkinja.
+    ru: Ты русский, а она сербка.
+    alt_sr: [Rus si, a ona je Srpkinja.]
+  - id: s.u01.l01.03
+    sr: Mi smo ovde!
+    ru: Мы здесь!
+    alt_sr: [Ovde smo!]
+    alt_ru: [Мы тут!]
+  - id: s.u01.l01.04
+    sr: Dobar dan, vi ste gospodin Petrović?
+    ru: Добрый день, вы господин Петрович?
+    alt_ru: [Здравствуйте, вы господин Петрович?]
+  - id: s.u01.l01.05
+    sr: Ovo je Marko i ovo je Ana, oni su ovde.
+    ru: Это Марко и это Ана, они здесь.
+    alt_ru: [Это Марко и это Ана, они тут.]
+
+names: [Marko, Ana, Petrović]
+
+exercises:
+  - id: x.u01.l01.01
+    type: fill_blank
+    sr: Ja ___ Ruskinja.
+    ru: Я русская.
+    options: [sam, si, je]
+    answer: sam
+    explain: 'С местоимением «ja» используется связка 1-го лица «sam»: «Ja sam Ruskinja».'
+  - id: x.u01.l01.02
+    type: fill_blank
+    sr: Marko ___ Srbin, a Ana je Ruskinja.
+    ru: Марко серб, а Ана русская.
+    options: [je, sam, smo]
+    answer: je
+    explain: 'В 3-м лице единственного числа (on / ona / Marko) используется связка «je».'
+  - id: x.u01.l01.03
+    type: fill_blank
+    sr: Mi ___ ovde, a oni su ovde.
+    ru: Мы здесь, и они здесь.
+    options: [smo, ste, su]
+    answer: smo
+    explain: '«mi smo» — мы, «vi ste» — вы, «oni su» — они.'

@@ -1,0 +1,103 @@
+id: u00.l03
+title: Как тебя зовут?
+
+words:
+  - id: w.kako_se_zoves
+    sr: kako se zoveš
+    ru: как тебя зовут
+    pos: phrase
+    emoji: 🙋
+  - id: w.kako_se_zovete
+    sr: kako se zovete
+    ru: как вас зовут
+    pos: phrase
+    emoji: 🤝
+  - id: w.zovem_se
+    sr: zovem se
+    ru: меня зовут
+    pos: phrase
+    emoji: 🪪
+    note: 'Буквально «зовусь». Без «ja» начинается с глагола: «Zovem se Ana», а с «ja» частица «se» встаёт второй: «Ja se zovem Ana».'
+  - id: w.ja
+    sr: ja
+    ru: я
+    pos: pron
+    emoji: ☝️
+  - id: w.ti
+    sr: ti
+    ru: ты
+    pos: pron
+    emoji: 👉
+  - id: w.drago_mi_je
+    sr: drago mi je
+    ru: приятно познакомиться
+    alt_ru: [очень приятно, мне приятно]
+    pos: phrase
+    emoji: 😊
+  - id: w.ovo_je
+    sr: ovo je
+    ru: это
+    pos: phrase
+    emoji: 👇
+    note: Буквально «это есть» — используется при представлении людей и предметов.
+  - id: w.gospodin
+    sr: gospodin
+    ru: господин
+    pos: noun
+    gender: m
+    emoji: 👔
+  - id: w.gospodja
+    sr: gospođa
+    ru: госпожа
+    pos: noun
+    gender: f
+    emoji: 👗
+
+sentences:
+  - id: s.u00.l03.01
+    sr: Zdravo! Kako se zoveš? — Zovem se Ana.
+    ru: Привет! Как тебя зовут? — Меня зовут Ана.
+    alt_sr: ['Zdravo! Kako se zoveš? — Ja se zovem Ana.']
+    alt_ru: [Здравствуй! Как тебя зовут? — Меня зовут Ана.]
+  - id: s.u00.l03.02
+    sr: Ja se zovem Marko. A ti?
+    ru: Меня зовут Марко. А тебя?
+    alt_sr: [Zovem se Marko. A ti?]
+    alt_ru: [Меня зовут Марко. А ты?]
+  - id: s.u00.l03.03
+    sr: Dobar dan, kako se zovete?
+    ru: Добрый день, как вас зовут?
+    alt_ru: [Здравствуйте, как вас зовут?]
+  - id: s.u00.l03.04
+    sr: Ovo je gospodin Petrović. — Drago mi je!
+    ru: Это господин Петрович. — Приятно познакомиться!
+    alt_ru: [Это господин Петрович. — Очень приятно!]
+  - id: s.u00.l03.05
+    sr: Ovo je gospođa Jovanović, i ovo je Ana.
+    ru: Это госпожа Йованович, и это Ана.
+    alt_ru: [Это госпожа Йованович и это Ана.]
+
+names: [Marko, Ana, Petrović, Jovanović]
+
+exercises:
+  - id: x.u00.l03.01
+    type: fill_blank
+    sr: Ja ___ zovem Ana.
+    ru: Меня зовут Ана.
+    options: [se, si, mi]
+    answer: se
+    explain: 'Возвратная частица «se» ставится на второе место в предложении: «Zovem se Ana», но «Ja se zovem Ana».'
+  - id: x.u00.l03.02
+    type: fill_blank
+    sr: Kako se ___? — Zovem se Marko.
+    ru: Как тебя зовут? — Меня зовут Марко.
+    options: [zoveš, zovem, zovete]
+    answer: zoveš
+    explain: 'Окончание -š во 2-м лице ед. числа («ты»): ti se zoveš.'
+  - id: x.u00.l03.03
+    type: fill_blank
+    sr: Drago ___ je!
+    ru: Приятно познакомиться!
+    options: [mi, se, ti]
+    answer: mi
+    explain: '«Drago mi je» буквально значит «приятно мне есть».'

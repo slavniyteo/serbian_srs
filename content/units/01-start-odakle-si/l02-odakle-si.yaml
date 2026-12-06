@@ -1,0 +1,111 @@
+id: u01.l02
+title: Откуда ты?
+
+words:
+  - id: w.odakle_si
+    sr: odakle si
+    ru: откуда ты
+    pos: phrase
+    emoji: 🌍
+  - id: w.odakle_ste
+    sr: odakle ste
+    ru: откуда вы
+    pos: phrase
+    emoji: 🌐
+  - id: w.iz_rusije
+    sr: iz Rusije
+    ru: из России
+    pos: phrase
+    emoji: 🇷🇺
+  - id: w.iz_srbije
+    sr: iz Srbije
+    ru: из Сербии
+    pos: phrase
+    emoji: 🇷🇸
+  - id: w.iz_moskve
+    sr: iz Moskve
+    ru: из Москвы
+    pos: phrase
+    emoji: 🏙️
+  - id: w.iz_beograda
+    sr: iz Beograda
+    ru: из Белграда
+    pos: phrase
+    emoji: 🏰
+  - id: w.zivim_u
+    sr: živim u
+    ru: живу в
+    alt_ru: [я живу в]
+    pos: phrase
+    emoji: 🏠
+  - id: w.nisam
+    sr: nisam
+    ru: я не
+    pos: verb
+    emoji: 🙅
+    note: 'Отрицательная форма связки «sam»: пишется слитно и может стоять в начале фразы («Nisam iz Beograda»).'
+  - id: w.nije
+    sr: nije
+    ru: он не
+    alt_ru: [она не, не]
+    pos: verb
+    emoji: 🚫
+    note: 'Отрицательная форма связки «je» (3-е лицо ед. ч.): «Marko nije iz Moskve».'
+  - id: w.ali
+    sr: ali
+    ru: но
+    pos: conj
+    emoji: ↔️
+
+sentences:
+  - id: s.u01.l02.01
+    sr: Odakle si, Ana? — Ja sam iz Rusije, iz Moskve.
+    ru: Откуда ты, Ана? — Я из России, из Москвы.
+    alt_sr: ['Odakle si, Ana? — Iz Rusije sam, iz Moskve.']
+  - id: s.u01.l02.02
+    sr: Dobar dan, odakle ste? — Iz Srbije sam, iz Beograda.
+    ru: Добрый день, откуда вы? — Я из Сербии, из Белграда.
+    alt_sr: ['Dobar dan, odakle ste? — Ja sam iz Srbije, iz Beograda.']
+    alt_ru: [Здравствуйте, откуда вы? — Я из Сербии, из Белграда.]
+  - id: s.u01.l02.03
+    sr: Ja sam iz Moskve, ali živim u Beogradu.
+    ru: Я из Москвы, но живу в Белграде.
+    alt_sr: ['Iz Moskve sam, ali živim u Beogradu.']
+    alt_ru: [Я из Москвы, но я живу в Белграде.]
+  - id: s.u01.l02.04
+    sr: Nisam iz Beograda, ja sam iz Moskve, ali živim u Srbiji.
+    ru: Я не из Белграда, я из Москвы, но живу в Сербии.
+    alt_sr: ['Ja nisam iz Beograda, iz Moskve sam, ali živim u Srbiji.']
+  - id: s.u01.l02.05
+    sr: Marko nije iz Rusije, on je Srbin iz Beograda.
+    ru: Марко не из России, он серб из Белграда.
+  - id: s.u01.l02.06
+    sr: Nisam iz Srbije, živim u Moskvi.
+    ru: Я не из Сербии, живу в Москве.
+    alt_sr: ['Ja nisam iz Srbije, živim u Moskvi.']
+    alt_ru: [Я не из Сербии, я живу в Москве.]
+
+names: [Marko, Ana]
+
+exercises:
+  - id: x.u01.l02.01
+    type: fill_blank
+    sr: Ja ___ iz Srbije, ja sam iz Rusije.
+    ru: Я не из Сербии, я из России.
+    options: [nisam, nije, sam]
+    answer: nisam
+    explain: 'Отрицание 1-го лица («я не») пишется слитно: «nisam».'
+  - id: x.u01.l02.02
+    type: fill_blank
+    sr: Iz Moskve ___, ali živim u Beogradu.
+    ru: Я из Москвы, но живу в Белграде.
+    options: [sam, ja, si]
+    answer: sam
+    explain: 'Без «ja» связка «sam» встаёт сразу после первого члена предложения («Iz Moskve»).'
+  - id: x.u01.l02.03
+    type: fill_blank
+    sr: Marko ___ Rus, on je Srbin.
+    ru: Марко не русский, он серб.
+    options: [nije, nisam, je]
+    answer: nije
+    explain: 'Отрицательная форма связки 3-го лица («je») — «nije».'

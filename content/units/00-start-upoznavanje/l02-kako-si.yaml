@@ -1,0 +1,110 @@
+id: u00.l02
+title: Как дела?
+
+words:
+  - id: w.kako_si
+    sr: kako si
+    ru: как дела
+    alt_ru: [как ты, как у тебя дела]
+    pos: phrase
+    emoji: 🙂
+    note: Буквально «как ты (есть)?» — неформальное обращение на «ты».
+  - id: w.kako_ste
+    sr: kako ste
+    ru: как у вас дела
+    alt_ru: [как вы, как дела]
+    pos: phrase
+    emoji: 🤝
+    note: Вежливое обращение на «Вы» или к группе людей.
+  - id: w.dobro
+    sr: dobro
+    ru: хорошо
+    alt_ru: [ладно]
+    pos: adv
+    emoji: 👍
+  - id: w.odlicno
+    sr: odlično
+    ru: отлично
+    alt_ru: [прекрасно, замечательно]
+    pos: adv
+    emoji: 🌟
+  - id: w.lose
+    sr: loše
+    ru: плохо
+    alt_ru: [неважно]
+    pos: adv
+    emoji: 😕
+  - id: w.a_ti
+    sr: a ti
+    ru: а ты
+    alt_ru: [а у тебя]
+    pos: phrase
+    emoji: 👉
+  - id: w.izvinite
+    sr: izvinite
+    ru: извините
+    alt_ru: [простите]
+    pos: verb
+    emoji: 🙏
+  - id: w.nema_na_cemu
+    sr: nema na čemu
+    ru: не за что
+    pos: phrase
+    emoji: 😊
+  - id: w.da
+    sr: da
+    ru: да
+    pos: part
+    emoji: ✅
+  - id: w.ne
+    sr: ne
+    ru: нет
+    pos: part
+    emoji: ❌
+
+sentences:
+  - id: s.u00.l02.01
+    sr: Zdravo, Marko! Kako si?
+    ru: Привет, Марко! Как дела?
+    alt_ru: [Привет, Марко! Как ты?, Здравствуй, Марко! Как дела?]
+  - id: s.u00.l02.02
+    sr: Dobro, hvala! A ti?
+    ru: Хорошо, спасибо! А ты?
+    alt_sr: [Hvala, dobro! A ti?]
+    alt_ru: [Спасибо, хорошо! А ты?, Хорошо, спасибо! А у тебя?]
+  - id: s.u00.l02.03
+    sr: Dobar dan! Kako ste? — Odlično, hvala!
+    ru: Добрый день! Как у вас дела? — Отлично, спасибо!
+    alt_ru:
+      [Добрый день! Как вы? — Отлично, спасибо!, Здравствуйте! Как у вас дела? — Отлично, спасибо!]
+  - id: s.u00.l02.04
+    sr: Da, dobro! Ne, loše!
+    ru: Да, хорошо! Нет, плохо!
+  - id: s.u00.l02.05
+    sr: Izvinite! — Molim, nema na čemu.
+    ru: Извините! — Пожалуйста, не за что.
+    alt_ru: [Простите! — Пожалуйста, не за что.]
+
+names: [Marko, Ana]
+
+exercises:
+  - id: x.u00.l02.01
+    type: fill_blank
+    sr: Dobar dan! Kako ___?
+    ru: Добрый день! Как у вас дела?
+    options: [ste, si, noć]
+    answer: ste
+    explain: 'При вежливом обращении на «Вы» используется связка «ste»: «Kako ste?».'
+  - id: x.u00.l02.02
+    type: fill_blank
+    sr: Hvala! — Nema na ___.
+    ru: Спасибо! — Не за что.
+    options: [čemu, jutro, dan]
+    answer: čemu
+    explain: 'Устойчивое выражение «Nema na čemu» — «не за что».'
+  - id: x.u00.l02.03
+    type: choose
+    prompt: Как спросить друга «Как дела?» на «ты»?
+    options: [Kako si?, Kako ste?, Izvinite?]
+    answer: Kako si?
+    explain: '«Kako si?» — на «ты», «Kako ste?» — вежливо на «Вы».'
