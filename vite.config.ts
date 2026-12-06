@@ -1,11 +1,37 @@
 import { defineConfig } from 'vitest/config';
 import preact from '@preact/preset-vite';
+import { VitePWA } from 'vite-plugin-pwa';
 
-// Relative base: the same build works on https://<user>.github.io/<repo>/
-// regardless of the repository name. Routing is hash-based, so no SPA fallback is needed.
 export default defineConfig({
   base: './',
-  plugins: [preact()],
+  plugins: [
+    preact(),
+    VitePWA({
+      registerType: 'autoUpdate',
+      includeAssets: ['icon.svg'],
+      manifest: {
+        name: 'Srpski — сербский язык',
+        short_name: 'Srpski',
+        description: 'Персональный тренажёр сербского языка',
+        lang: 'ru',
+        theme_color: '#58cc02',
+        background_color: '#ffffff',
+        display: 'standalone',
+        orientation: 'portrait',
+        icons: [
+          {
+            src: 'icon.svg',
+            sizes: 'any',
+            type: 'image/svg+xml',
+            purpose: 'any maskable',
+          },
+        ],
+      },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,json,woff2}'],
+      },
+    }),
+  ],
   build: {
     target: 'es2020',
     sourcemap: true,

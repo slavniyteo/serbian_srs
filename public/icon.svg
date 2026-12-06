@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#58cc02"/>
+  <g transform="translate(96, 124)">
+    <rect x="0" y="0" width="320" height="88" rx="20" fill="#d63031"/>
+    <rect x="0" y="88" width="320" height="88" fill="#0984e3"/>
+    <rect x="0" y="176" width="320" height="88" rx="20" fill="#ffffff"/>
+    <rect x="0" y="68" width="320" height="40" fill="#d63031"/>
+    <rect x="0" y="156" width="320" height="40" fill="#0984e3"/>
+  </g>
+  <text x="256" y="308" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="108" fill="#ffffff" stroke="#131f24" stroke-width="8">SR</text>
+</svg>

@@ -1,4 +1,4 @@
-import { computed, signal } from '@preact/signals';
+import { computed, signal } from '@preact/signals-core';
 import { course, courseIndex } from '../content';
 import type { ScriptMode } from '../content/types';
 import type { ItemSessionSummary } from '../engine/session';
