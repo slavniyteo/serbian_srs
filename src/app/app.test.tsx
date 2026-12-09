@@ -24,21 +24,21 @@ afterEach(() => {
 });
 
 describe('Full application integration flows', () => {
-  it('renders Path screen in Cyrillic by default, opens Unit Guide, switches script to Latin, and unlocks next lesson on completion', async () => {
+  it('renders Path screen in Latin by default, opens Unit Guide, switches script to Cyrillic, and unlocks next lesson on completion', async () => {
     const { findByText, getAllByText, getByText } = render(<App />);
 
-    // Path screen loads with Unit 1 in Cyrillic by default (matching textbook script)
-    await findByText(/Добар дан! — Добрый день! Знакомство и аудитория/);
+    // Path screen loads with Unit 1 in Latin by default
+    await findByText(/Dobar dan! — Добрый день! Знакомство и аудитория/);
     expect(getByText('Приветствия и как дела')).toBeTruthy();
 
-    // Switch script to Latin and verify immediate UI reaction on Path
-    await updateSettings({ script: 'lat' });
-    await findByText(/Dobar dan! — Добрый день! Знакомство и аудитория/);
+    // Switch script to Cyrillic and verify immediate UI reaction on Path
     await updateSettings({ script: 'cyr' });
+    await findByText(/Добар дан! — Добрый день! Знакомство и аудитория/);
+    await updateSettings({ script: 'lat' });
 
     // Navigate to Unit 1 grammar guide
     fireEvent.click(getAllByText('📖 Справка')[0]!);
-    await findByText(/Азбука и латиница: пиши как говоришь/);
+    await findByText(/Латиница и кириллица: пиши как говоришь/);
 
     // Complete lesson ch01.l01 and verify export -> reset -> import preserves progress
     await recordLessonCompletion({

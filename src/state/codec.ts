@@ -111,6 +111,14 @@ export function sanitizeImportedProgress(raw: unknown): Progress {
     throw new Error(`Схема данных (${schema}) новее версии приложения (${CURRENT_SCHEMA})`);
   }
   const base = createEmptyProgress();
+  const rawSettings =
+    obj.settings && typeof obj.settings === 'object'
+      ? (obj.settings as Partial<Progress['settings']>)
+      : null;
+  const mergedSettings = rawSettings ? { ...base.settings, ...rawSettings } : base.settings;
+  if (!mergedSettings.updatedAt) {
+    mergedSettings.script = base.settings.script;
+  }
   return {
     schema: CURRENT_SCHEMA,
     lessons:
@@ -120,10 +128,7 @@ export function sanitizeImportedProgress(raw: unknown): Progress {
     cards:
       obj.cards && typeof obj.cards === 'object' ? (obj.cards as Progress['cards']) : base.cards,
     xp: obj.xp && typeof obj.xp === 'object' ? (obj.xp as Progress['xp']) : base.xp,
-    settings:
-      obj.settings && typeof obj.settings === 'object'
-        ? { ...base.settings, ...(obj.settings as Partial<Progress['settings']>) }
-        : base.settings,
+    settings: mergedSettings,
     reports:
       obj.reports && typeof obj.reports === 'object'
         ? (obj.reports as Progress['reports'])
