@@ -1,0 +1,122 @@
+id: ch03.l03
+title: Люблю и хочу (да + презент)
+
+words:
+  - id: w.volim
+    sr: volim
+    alt_sr: [ja volim]
+    ru: люблю
+    alt_ru: [я люблю]
+    pos: verb
+    emoji: ❤️
+    note: 'Инфинитив «voleti»: volim, voliš, voli, volimo, volite, oni vole. После него используется «da + настоящее время»!'
+  - id: w.zelim
+    sr: želim
+    alt_sr: [ja želim]
+    ru: хочу
+    alt_ru: [я хочу, желаю]
+    pos: verb
+    emoji: 🌟
+    note: 'Инфинитив «želeti»: želim, želiš, želi, želimo, želite, oni žele («želim da govorim» — хочу говорить).'
+  - id: w.vidim
+    sr: vidim
+    alt_sr: [ja vidim]
+    ru: вижу
+    alt_ru: [я вижу]
+    pos: verb
+    emoji: 👀
+    note: 'Инфинитив «videti»: vidim, vidiš, vidi, vidimo, vidite, oni vide.'
+  - id: w.trazim
+    sr: tražim
+    alt_sr: [ja tražim]
+    ru: ищу
+    alt_ru: [я ищу]
+    pos: verb
+    emoji: 🔎
+    note: 'Инфинитив «tražiti»: tražim, tražiš, traži, tražimo, tražite, oni traže.'
+  - id: w.soba
+    sr: soba
+    ru: комната
+    pos: noun
+    gender: f
+    emoji: 🚪
+    note: '«U sobi» — в комнате.'
+  - id: w.recnik
+    sr: rečnik
+    ru: словарь
+    pos: noun
+    gender: m
+    emoji: 📕
+    note: 'От «reč» (слово). Мн. ч. с чередованием k → c: «rečnici»; местный п.: «u rečniku».'
+  - id: w.srecan
+    sr: srećan
+    ru: счастливый
+    alt_ru: [рад, довольный]
+    pos: adj
+    gender: m
+    emoji: 😊
+    note: 'Беглое «a»: srećan (м. р.), srećna (ж. р.), srećno (ср. р. и пожелание «Srećno!» — Удачи!).'
+  - id: w.vazno
+    sr: važno
+    ru: важно
+    pos: adv
+    emoji: ❗
+    note: 'Прилагательное: važan (м. р.), važna (ж. р.), važno (ср. р.).'
+
+sentences:
+  - id: s.ch03.l03.01
+    sr: Majk je srećan, a Maša je srećna zato što uči srpski jezik.
+    ru: Майк счастлив, а Маша счастлива, потому что учит сербский язык.
+    alt_ru:
+      - 'Майк рад, а Маша рада, потому что изучает сербский язык.'
+  - id: s.ch03.l03.02
+    sr: Ja volim Beograd i želim da živim u Beogradu!
+    ru: Я люблю Белград и хочу жить в Белграде!
+    alt_sr: [Volim Beograd i želim da živim u Beogradu!]
+  - id: s.ch03.l03.03
+    sr: 'Ovo je moja soba i ovo je moj rečnik: sedim u sobi i tražim nove reči u rečniku.'
+    ru: 'Это моя комната и это мой словарь: я сижу в комнате и ищу новые слова в словаре.'
+    alt_sr:
+      - 'Ovo je moja soba i ovo je moj rečnik: ja sedim u sobi i tražim nove reči u rečniku.'
+  - id: s.ch03.l03.04
+    sr: Ona uči i gramatiku zato što voli da govori pravilno. Misli da je to važno!
+    ru: Она учит и грамматику, потому что любит говорить правильно. Она думает, что это важно!
+  - id: s.ch03.l03.05
+    sr: Svi mi želimo da govorimo srpski, a turisti žele da vide stari most.
+    ru: Все мы хотим говорить по-сербски, а туристы хотят увидеть старый мост.
+  - id: s.ch03.l03.06
+    sr: Izvinite, ja ne vidim dobro, gde se nalazi Trg Slavija?
+    ru: Извините, я плохо вижу, где находится площадь Славия?
+    alt_sr:
+      - 'Izvinite, ne vidim dobro, gde se nalazi Trg Slavija?'
+
+names: [Majk, Maša, Beograd, Beogradu, Slavija]
+
+exercises:
+  - id: x.ch03.l03.01
+    type: fill_blank
+    sr: Ona uči srpski zato što želi da ___ u Beogradu.
+    ru: Она учит сербский, потому что хочет жить в Белграде.
+    options: [živi, živeti, živim]
+    answer: živi
+    explain: 'После «želi da» глагол ставится в настоящем времени в том же лице (3-е л. ед. ч. «ona želi da živi»), а не в инфинитиве!'
+  - id: x.ch03.l03.02
+    type: fill_blank
+    sr: Svi mi želimo da ___ srpski pravilno.
+    ru: Все мы хотим говорить по-сербски правильно.
+    options: [govorimo, govoriti, govore]
+    answer: govorimo
+    explain: 'Подлежащее «mi» → оба глагола стоят в 1-м лице мн. числа: «mi želimo da govorimo».'
+  - id: x.ch03.l03.03
+    type: fill_blank
+    sr: Turisti ___ da vide stari most i lep park.
+    ru: Туристы хотят увидеть старый мост и красивый парк.
+    options: [žele, želi, želimo]
+    answer: žele
+    explain: '«Turisti» (они) — 3-е лицо мн. числа, окончание -e: «turisti žele da vide».'
+  - id: x.ch03.l03.04
+    type: choose
+    prompt: Как по-сербски сказать «Лекарь (врач) не любит опаздывать»?
+    options: [Lekar ne voli da kasni., Lekar ne voli kasniti., Lekar nije voli da kasni.]
+    answer: Lekar ne voli da kasni.
+    explain: 'В сербском стандартная разговорная модель — «voleti + da + настоящее время» в том же лице: «Lekar ne voli da kasni».'

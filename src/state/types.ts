@@ -58,7 +58,7 @@ export function createEmptyProgress(): Progress {
     xp: {},
     settings: {
       dailyGoal: 20,
-      script: 'lat',
+      script: 'cyr',
       soundEnabled: true,
       unlockAll: false,
       updatedAt: 0,

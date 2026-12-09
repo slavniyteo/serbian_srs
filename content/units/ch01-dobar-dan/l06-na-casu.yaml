@@ -1,0 +1,123 @@
+id: ch01.l06
+title: На уроке и в чате группы
+
+words:
+  - id: w.razumem
+    sr: razumem
+    alt_sr: [ja razumem]
+    ru: понимаю
+    alt_ru: [я понимаю]
+    pos: verb
+    emoji: 💡
+    note: С отрицанием пишется раздельно — «ne razumem» (не понимаю).
+  - id: w.govorim
+    sr: govorim
+    alt_sr: [ja govorim]
+    ru: говорю
+    alt_ru: [я говорю]
+    pos: verb
+    emoji: 🗣️
+    note: 'Вежливая форма или мн. ч.: «govorite» (вы говорите / говорите!).'
+  - id: w.polako
+    sr: polako
+    ru: медленно
+    alt_ru: ['не спеша', 'потихоньку']
+    pos: adv
+    emoji: 🐢
+    note: Любимое сербское слово — и «медленно», и «не торопись, спокойно».
+  - id: w.pitanje
+    sr: pitanje
+    ru: вопрос
+    pos: noun
+    gender: n
+    emoji: ❓
+  - id: w.pasos
+    sr: pasoš
+    ru: паспорт
+    pos: noun
+    gender: m
+    emoji: 🛂
+  - id: w.sta_znaci
+    sr: šta znači
+    ru: что значит
+    alt_ru: [что означает]
+    pos: phrase
+    emoji: 🔍
+  - id: w.kako_se_kaze
+    sr: kako se kaže
+    ru: как сказать
+    alt_ru: [как говорится]
+    pos: phrase
+    emoji: 💬
+    note: 'Ответ строится так же: «Kaže se...» (Говорится...).'
+  - id: w.kasnim
+    sr: kasnim
+    alt_sr: [ja kasnim]
+    ru: опаздываю
+    alt_ru: [я опаздываю]
+    pos: verb
+    emoji: ⏰
+    note: 'Фраза для опоздавших на урок: «Izvinite što kasnim!» (Извините, что опаздываю!).'
+
+sentences:
+  - id: s.ch01.l06.01
+    sr: Ne razumem dobro srpski. Molim Vas, govorite polako!
+    ru: Я плохо понимаю по-сербски. Пожалуйста, говорите медленно!
+    alt_sr:
+      - 'Ja ne razumem dobro srpski. Molim Vas, govorite polako!'
+    alt_ru:
+      - 'Не понимаю хорошо по-сербски. Прошу вас, говорите медленно!'
+  - id: s.ch01.l06.02
+    sr: Moja drugarica je Srpkinja, a ja govorim srpski pomalo.
+    ru: Моя подруга сербка, а я немного говорю по-сербски.
+    alt_sr:
+      - 'Moja drugarica je Srpkinja, a govorim srpski pomalo.'
+    alt_ru:
+      - 'Моя подруга — сербка, а я говорю по-сербски понемногу.'
+  - id: s.ch01.l06.03
+    sr: Zdravo! Šta znači ime? — Tvoje ime je Bruno. — Aha, razumem!
+    ru: Привет! Что значит «имя»? — Твоё имя — Бруно. — Ага, понимаю!
+  - id: s.ch01.l06.04
+    sr: Dobro jutro, profesore! Izvinite što kasnim! — Nema problema! Vidimo se!
+    ru: Доброе утро, профессор! Извините, что опаздываю! — Нет проблем! Увидимся!
+    alt_ru:
+      - 'Доброе утро, преподаватель! Простите, что опаздываю! — Без проблем! Увидимся!'
+  - id: s.ch01.l06.05
+    sr: Ćao! Kako se kaže pasoš? — Kaže se pasoš!
+    ru: Привет! Как сказать «паспорт»? — Говорится «пасош»!
+  - id: s.ch01.l06.06
+    sr: 'Izvinite, ovo je moje pitanje: kako se čita ovo slovo?'
+    ru: 'Извините, вот мой вопрос: как читается эта буква?'
+    alt_ru:
+      - 'Простите, это мой вопрос: как читается эта буква?'
+
+names: [Bruno, Srpkinja, Vas]
+
+exercises:
+  - id: x.ch01.l06.01
+    type: fill_blank
+    sr: Dobro jutro, profesore! Izvinite ___ kasnim!
+    ru: Доброе утро, профессор! Извините, что опаздываю!
+    options: [što, šta, ko]
+    answer: što
+    explain: 'После глаголов эмоции и извинения («Izvinite što...» — «Извините, что...») используется союз «što».'
+  - id: x.ch01.l06.02
+    type: fill_blank
+    sr: ___ razumem dobro srpski. Molim Vas, govorite polako!
+    ru: Я плохо понимаю по-сербски. Пожалуйста, говорите медленно!
+    options: [Ne, Nisam, Nije]
+    answer: Ne
+    explain: 'С обычными глаголами частица «ne» пишется раздельно: «ne razumem», «ne govorim». Слитно пишутся только формы «nisam / nije».'
+  - id: x.ch01.l06.03
+    type: fill_blank
+    sr: Kako ___ kaže pasoš? — Kaže se pasoš!
+    ru: Как говорится «паспорт»? — Говорится «пасош»!
+    options: [se, sam, si]
+    answer: se
+    explain: 'Безличный оборот «Kako se kaže...? — Kaže se...» образуется с возвратной частицей «se» на втором месте.'
+  - id: x.ch01.l06.04
+    type: choose
+    prompt: Как вежливо попросить преподавателя повторить фразу?
+    options: ['Ponovite, molim Vas!', 'Izvinite što kasnim!', 'Drago mi je!']
+    answer: Ponovite, molim Vas!
+    explain: '«Ponovite, molim Vas!» — «Повторите, пожалуйста!» (из блока фраз для урока на с. 9).'

@@ -1,0 +1,123 @@
+id: ch01.l03
+title: Кто ты? Профессии и люди
+
+words:
+  - id: w.profesor
+    sr: profesor
+    ru: профессор
+    alt_ru: [преподаватель]
+    pos: noun
+    gender: m
+    emoji: 👨‍🏫
+    note: Женский род — «profesorka»; при обращении к мужчине — звательный падеж «profesore!».
+  - id: w.student
+    sr: student
+    ru: студент
+    pos: noun
+    gender: m
+    emoji: 🎓
+  - id: w.studentkinja
+    sr: studentkinja
+    ru: студентка
+    pos: noun
+    gender: f
+    emoji: 👩‍🎓
+    note: Суффикс -kinja образует слова женского рода (studentkinja, Srpkinja, Ruskinja).
+  - id: w.penzioner
+    sr: penzioner
+    ru: пенсионер
+    pos: noun
+    gender: m
+    emoji: 👴
+  - id: w.direktor
+    sr: direktor
+    ru: директор
+    pos: noun
+    gender: m
+    emoji: 💼
+  - id: w.lekar
+    sr: lekar
+    ru: врач
+    alt_ru: [доктор]
+    pos: noun
+    gender: m
+    emoji: 🩺
+    note: Женский род — «lekarka» (женщина-врач).
+  - id: w.novinar
+    sr: novinar
+    ru: журналист
+    pos: noun
+    gender: m
+    emoji: 🎤
+    note: От «novine» (газета). Женский род — «novinarka».
+  - id: w.taksista
+    sr: taksista
+    ru: таксист
+    pos: noun
+    gender: m
+    emoji: 🚕
+    note: Оканчивается на -a, но обозначает мужчину и относится к мужскому роду (как «kolega» и «komšija»).
+
+sentences:
+  - id: s.ch01.l03.01
+    sr: Dobar dan, profesore! — Ne, ja nisam profesor! Ja sam student!
+    ru: Добрый день, профессор! — Нет, я не профессор! Я студент!
+    alt_sr:
+      - Dobar dan, profesore! — Ne, nisam profesor! Student sam!
+      - Dobar dan, profesore! — Ne, nisam profesor! Ja sam student!
+    alt_ru:
+      - Здравствуйте, преподаватель! — Нет, я не преподаватель! Я студент!
+  - id: s.ch01.l03.02
+    sr: Ja sam Majk. Ja sam penzioner i ja sam Englez.
+    ru: Я Майк. Я пенсионер и я англичанин.
+    alt_sr: [Ja sam Majk. Penzioner sam i Englez sam.]
+  - id: s.ch01.l03.03
+    sr: Ja se zovem Ivan. Ja sam Rus i direktor sam.
+    ru: Меня зовут Иван. Я русский и я директор.
+    alt_sr:
+      - Zovem se Ivan. Ja sam Rus i ja sam direktor.
+      - Zovem se Ivan. Rus sam i direktor sam.
+  - id: s.ch01.l03.04
+    sr: Ko je Nemanja? Šta je on? — On je profesor, a Maša je studentkinja.
+    ru: Кто Неманья? Кто он по профессии? — Он профессор, а Маша студентка.
+    alt_ru:
+      - Кто такой Неманья? Кем он работает? — Он преподаватель, а Маша студентка.
+      - Кто Неманья? Кто он? — Он профессор, а Маша студентка.
+  - id: s.ch01.l03.05
+    sr: Ko je to? — To je lekar, a ovo je novinar.
+    ru: Кто это? — Это врач, а это журналист.
+    alt_ru:
+      - 'Кто это? — То врач, а это журналист.'
+  - id: s.ch01.l03.06
+    sr: Da li je on taksista ili vozač? — On je taksista.
+    ru: Он таксист или водитель? — Он таксист.
+
+names: [Maša, Bruno, Ivan, Majk, Nemanja, Rus, Englez]
+
+exercises:
+  - id: x.ch01.l03.01
+    type: choose
+    prompt: Как по-сербски спросить о профессии человека («Кто он по профессии?»)?
+    options: [Šta je on?, Kako je on?, Gde je on?]
+    answer: Šta je on?
+    explain: 'Об имени и личности спрашивают «Ko je on?», а о профессии — буквально «Šta je on?» («Что он есть?»).'
+  - id: x.ch01.l03.02
+    type: fill_blank
+    sr: Dobar dan, ___! — Ne, ja nisam profesor, ja sam student!
+    ru: Добрый день, профессор! — Нет, я не профессор, я студент!
+    options: [profesore, profesor, profesorka]
+    answer: profesore
+    explain: 'При прямом обращении к мужчине используется звательный падеж с окончанием -e: «profesore!».'
+  - id: x.ch01.l03.03
+    type: fill_blank
+    sr: Ivan je direktor, a Maša je ___.
+    ru: Иван директор, а Маша студентка.
+    options: [studentkinja, student, penzioner]
+    answer: studentkinja
+    explain: 'В сербском для женщин принято использовать женскую форму профессии или статуса: «studentkinja».'
+  - id: x.ch01.l03.04
+    type: choose
+    prompt: Какое местоимение заменяет слово мужского рода «taksista»?
+    options: [on, ona, ono]
+    answer: on
+    explain: 'Слова на -a, обозначающие мужчин («taksista», «kolega», «komšija»), относятся к мужскому роду (on).'

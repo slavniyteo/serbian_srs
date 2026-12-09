@@ -1,0 +1,118 @@
+id: ch03.l05
+title: Чей? Его, её, их и семья
+
+words:
+  - id: w.ciji
+    sr: čiji
+    ru: чей
+    pos: pron
+    gender: m
+    emoji: ❓
+    note: 'Согласуется с предметом в роде и числе: čiji (м. ед. и м. мн.), čija (ж. ед. и ср. мн.), čije (ср. ед. и ж. мн.).'
+  - id: w.njegov
+    sr: njegov
+    ru: его
+    pos: pron
+    gender: m
+    emoji: 👨
+    note: 'В отличие от русского, изменяется по роду и числу предмета! Njegov sto, njegova knjiga, njegovo ime, njegovi drugovi.'
+  - id: w.njen
+    sr: njen
+    ru: её
+    pos: pron
+    gender: m
+    emoji: 👩
+    note: 'Тоже согласуется с предметом! Njen rečnik (м. р.), njena soba (ж. р.), njeno mesto (ср. р.), njene sveske (ж. мн.).'
+  - id: w.njihov
+    sr: njihov
+    ru: их
+    pos: pron
+    gender: m
+    emoji: 👨‍👩‍👧
+    note: 'Согласуется с предметом: njihov grad (м. р.), njihova zemlja (ж. р.), njihovo dete (ср. р.), njihove torbe (ж. мн.).'
+  - id: w.porodica
+    sr: porodica
+    ru: семья
+    pos: noun
+    gender: f
+    emoji: 👨‍👩‍👧‍👦
+  - id: w.zena
+    sr: žena
+    ru: жена
+    alt_ru: [женщина]
+    pos: noun
+    gender: f
+    emoji: 👩
+    note: 'Значит и «жена» (супруга), и «женщина».'
+  - id: w.sin
+    sr: sin
+    ru: сын
+    pos: noun
+    gender: m
+    emoji: 👦
+  - id: w.cerka
+    sr: ćerka
+    ru: дочь
+    alt_ru: [дочка]
+    pos: noun
+    gender: f
+    emoji: 👧
+    note: 'Обрати внимание на мягкую начальную букву «ћ / ć».'
+
+sentences:
+  - id: s.ch03.l05.01
+    sr: Čiji je to drug? — To je moj drug, a to je njegov sin.
+    ru: Чей это друг? — Это мой друг, а это его сын.
+  - id: s.ch03.l05.02
+    sr: Čija je ovo soba? — Ovo je njena soba, ovo je njen sto, a ovde su njene sveske.
+    ru: Чья это комната? — Это её комната, это её стол, а здесь её тетради.
+  - id: s.ch03.l05.03
+    sr: 'Ovo je moja porodica: ovo je moja žena, ovo je moj sin, a ovo je naša ćerka.'
+    ru: 'Это моя семья: это моя жена, это мой сын, а это наша дочь.'
+    alt_ru:
+      - 'Это моя семья: это моя жена, это мой сын, а это наша дочка.'
+  - id: s.ch03.l05.04
+    sr: 'Oni su Srbi: njihov grad je lep i njihova zemlja je lepa!'
+    ru: 'Они сербы: их город красивый и их страна красивая!'
+  - id: s.ch03.l05.05
+    sr: Njegovi časovi su interesantni, a njegova objašnjenja su dobra.
+    ru: Его уроки интересные, а его объяснения хорошие.
+    alt_ru:
+      - 'Его занятия интересные, а его объяснения хорошие.'
+  - id: s.ch03.l05.06
+    sr: Čija je to onda knjiga? — Možda je to njegova knjiga! — U redu, vidimo se sutra!
+    ru: Чья же тогда это книга? — Может быть, это его книга! — Хорошо, увидимся завтра!
+    alt_ru:
+      - 'Чья тогда это книга? — Возможно, это его книга! — Ладно, увидимся завтра!'
+
+names: [Srbi]
+
+exercises:
+  - id: x.ch03.l05.01
+    type: fill_blank
+    sr: ___ je ovo olovka? — Njegova!
+    ru: Чей это карандаш? — Его!
+    options: [Čija, Čiji, Čije]
+    answer: Čija
+    explain: 'Слово «olovka» в сербском женского рода, поэтому и вопрос, и ответ стоят в женском роде: «Čija je ovo olovka? — Njegova!».'
+  - id: x.ch03.l05.02
+    type: fill_blank
+    sr: 'Ovo je Maša: ovo je njena soba, a ovo je ___ rečnik.'
+    ru: 'Это Маша: это её комната, а это её словарь.'
+    options: [njen, njena, njegov]
+    answer: njen
+    explain: 'Обладатель — Маша («её» → корень njen-), а предмет «rečnik» — мужского рода, поэтому форма м. р. «njen rečnik»!'
+  - id: x.ch03.l05.03
+    type: fill_blank
+    sr: 'Ovo je Nemanja: ___ knjiga je na stolu.'
+    ru: 'Это Неманья: его книга на столе.'
+    options: [njegova, njegov, njena]
+    answer: njegova
+    explain: 'В сербском «его» согласуется с родом предмета! «Knjiga» — женского рода → «njegova knjiga» (его книга).'
+  - id: x.ch03.l05.04
+    type: fill_blank
+    sr: ___ su to torbe? — To su njihove torbe.
+    ru: Чьи это сумки? — Это их сумки.
+    options: [Čije, Čiji, Čija]
+    answer: Čije
+    explain: '«Torbe» — мн. число женского рода (оне), поэтому окончания притяжательных во мн. ч. ж. р. на -e: «Čije su to torbe? — Njihove torbe».'

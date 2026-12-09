@@ -213,19 +213,21 @@ describe('streak, unlock, and FSRS', () => {
   });
 
   it('unlocks lessons sequentially and advances continue target', () => {
+    const firstId = course.units[0]!.lessons[0]!.id;
+    const secondId = course.units[0]!.lessons[1]!.id;
     const unlocked0 = computeUnlockedLessons(course, {}, false);
-    expect(unlocked0.get('u00.l01')).toBe(true);
-    expect(unlocked0.get('u00.l02')).toBe(false);
+    expect(unlocked0.get(firstId)).toBe(true);
+    expect(unlocked0.get(secondId)).toBe(false);
     expect(pickContinueTarget(course, {}, false)).toEqual({
       kind: 'lesson',
-      lessonId: 'u00.l01',
+      lessonId: firstId,
     });
 
-    const afterL1 = { 'u00.l01': { completions: 1, bestAccuracy: 1, lastAt: 1 } };
-    expect(computeUnlockedLessons(course, afterL1, false).get('u00.l02')).toBe(true);
+    const afterL1 = { [firstId]: { completions: 1, bestAccuracy: 1, lastAt: 1 } };
+    expect(computeUnlockedLessons(course, afterL1, false).get(secondId)).toBe(true);
     expect(pickContinueTarget(course, afterL1, false)).toEqual({
       kind: 'lesson',
-      lessonId: 'u00.l02',
+      lessonId: secondId,
     });
   });
 

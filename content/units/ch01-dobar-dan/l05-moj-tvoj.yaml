@@ -1,0 +1,118 @@
+id: ch01.l05
+title: Мой, твой, наш, ваш
+
+words:
+  - id: w.moj
+    sr: moj
+    ru: мой
+    pos: pron
+    gender: m
+    emoji: ☝️
+    note: 'Согласуется с родом предмета: moj (м. р.), moja (ж. р.), moje (ср. р.).'
+  - id: w.tvoj
+    sr: tvoj
+    ru: твой
+    pos: pron
+    gender: m
+    emoji: 👉
+    note: 'Формы по родам: tvoj (м. р.), tvoja (ж. р.), tvoje (ср. р.).'
+  - id: w.nas
+    sr: naš
+    ru: наш
+    pos: pron
+    gender: m
+    emoji: 👥
+    note: 'Формы по родам: naš (м. р.), naša (ж. р.), naše (ср. р.).'
+  - id: w.vas
+    sr: vaš
+    ru: ваш
+    pos: pron
+    gender: m
+    emoji: 🤝
+    note: 'Формы по родам: vaš (м. р.), vaša (ж. р.), vaše (ср. р.). При вежливом обращении к одному человеку — «Vaš».'
+  - id: w.mesto
+    sr: mesto
+    ru: место
+    pos: noun
+    gender: n
+    emoji: 💺
+  - id: w.ime
+    sr: ime
+    ru: имя
+    pos: noun
+    gender: n
+    emoji: 🏷️
+    note: Средний род на -e («moje ime»), как и «prezime» (фамилия).
+  - id: w.posao
+    sr: posao
+    ru: работа
+    alt_ru: [дело]
+    pos: noun
+    gender: m
+    emoji: 💼
+    note: 'Оканчивается на -o, но это мужской род (как «sto»): «moj posao», «vaš posao»!'
+  - id: w.racunar
+    sr: računar
+    ru: компьютер
+    pos: noun
+    gender: m
+    emoji: 💻
+    note: Исконно сербское слово (наравне с «kompjuter»).
+
+sentences:
+  - id: s.ch01.l05.01
+    sr: Izvini, da li je to tvoje mesto? — Da, ovo je moje mesto.
+    ru: Извини, это твоё место? — Да, это моё место.
+    alt_ru:
+      - 'Прости, это твоё место? — Да, это моё место.'
+  - id: s.ch01.l05.02
+    sr: A gde je naš profesor? — Evo, naš profesor dolazi.
+    ru: А где наш профессор? — Вот, наш профессор идёт.
+    alt_ru:
+      - 'А где наш преподаватель? — Вот, наш преподаватель подходит.'
+  - id: s.ch01.l05.03
+    sr: Ovo je moj računar, a to je tvoj udžbenik.
+    ru: Это мой компьютер, а то твой учебник.
+  - id: s.ch01.l05.04
+    sr: Ovo je moja knjiga i moja sveska, a to je vaša torba.
+    ru: Это моя книга и моя тетрадь, а то ваша сумка.
+  - id: s.ch01.l05.05
+    sr: Moje ime je Majk, a tvoje ime je Bruno.
+    ru: Моё имя — Майк, а твоё имя — Бруно.
+    alt_ru:
+      - 'Меня зовут Майк, а тебя зовут Бруно.'
+  - id: s.ch01.l05.06
+    sr: Ovo je vaš posao, a ovo je naša učionica.
+    ru: Это ваша работа, а это наша аудитория.
+
+names: [Majk, Bruno]
+
+exercises:
+  - id: x.ch01.l05.01
+    type: fill_blank
+    sr: Ovo je ___ knjiga, a to je tvoja sveska.
+    ru: Это моя книга, а то твоя тетрадь.
+    options: [moja, moj, moje]
+    answer: moja
+    explain: '«Knjiga» — женского рода, поэтому выбираем форму «moja».'
+  - id: x.ch01.l05.02
+    type: fill_blank
+    sr: Ovo je ___ posao.
+    ru: Это ваша работа.
+    options: [vaš, vaša, vaše]
+    answer: vaš
+    explain: 'Ловушка рода: слово «posao» (работа) в сербском мужского рода, поэтому «vaš posao», а не «vaše»!'
+  - id: x.ch01.l05.03
+    type: fill_blank
+    sr: Kako je ___ prezime? — Jović.
+    ru: Какая у тебя фамилия? — Йович.
+    options: [tvoje, tvoj, tvoja]
+    answer: tvoje
+    explain: 'Слова «ime» и «prezime» среднего рода (оно), поэтому «tvoje prezime» и «moje ime».'
+  - id: x.ch01.l05.04
+    type: fill_blank
+    sr: Ovo je ___ đak i naša škola.
+    ru: Это наш ученик и наша школа.
+    options: [naš, naša, naše]
+    answer: naš
+    explain: '«Đak» (ученик) — мужского рода → «naš đak».'

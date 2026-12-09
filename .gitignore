@@ -8,3 +8,4 @@ src/generated/
 !.vscode/extensions.json
 test-results/
 playwright-report/
+books/

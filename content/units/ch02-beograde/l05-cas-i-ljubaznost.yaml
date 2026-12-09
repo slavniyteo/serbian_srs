@@ -1,0 +1,121 @@
+id: ch02.l05
+title: Вежливость и урок сербского
+
+words:
+  - id: w.izvolite
+    sr: izvolite
+    ru: вот, пожалуйста
+    alt_ru: [возьмите, проходите, прошу]
+    pos: verb
+    emoji: 🤲
+    note: 'Говорят, когда что-то подают или приглашают войти (на «ты» — «izvoli»). «Molim» в этой ситуации не говорят!'
+  - id: w.sedite
+    sr: sedite
+    ru: садитесь
+    alt_ru: [присаживайтесь]
+    pos: verb
+    emoji: 💺
+  - id: w.nema_na_cemu
+    sr: nema na čemu
+    ru: не за что
+    pos: phrase
+    emoji: 😊
+  - id: w.nema_problema
+    sr: nema problema
+    ru: нет проблем
+    alt_ru: [без проблем, ничего страшного]
+    pos: phrase
+    emoji: 👌
+  - id: w.prvi_put
+    sr: prvi put
+    ru: первый раз
+    alt_ru: [в первый раз, впервые]
+    pos: phrase
+    emoji: 1️⃣
+  - id: w.nov
+    sr: nov
+    alt_sr: [novi]
+    ru: новый
+    pos: adj
+    gender: m
+    emoji: ✨
+    note: 'Формы по родам: nov / novi (м. р.), nova (ж. р.), novo (ср. р.).'
+  - id: w.tezak
+    sr: težak
+    ru: трудный
+    alt_ru: [тяжёлый, сложный]
+    pos: adj
+    gender: m
+    emoji: 🏋️
+    note: 'Чередование ž → š перед глухим k в ж. и ср. роде: težak (м. р.), но teška (ж. р.), teško (ср. р.)!'
+  - id: w.idemo_na_kafu
+    sr: idemo na kafu
+    ru: идём на кофе
+    alt_ru: [пойдём выпьем кофе, идём пить кофе]
+    pos: phrase
+    emoji: ☕
+
+sentences:
+  - id: s.ch02.l05.01
+    sr: Da li ste Vi nova studentkinja? — Jesam, zovem se Ana, ovde sam prvi put.
+    ru: Вы новая студентка? — Да, меня зовут Ана, я здесь первый раз.
+    alt_sr:
+      - 'Jeste li Vi nova studentkinja? — Jesam, ja se zovem Ana, ovde sam prvi put.'
+    alt_ru:
+      - 'Вы новая студентка? — Да, меня зовут Ана, я тут в первый раз.'
+  - id: s.ch02.l05.02
+    sr: Sedite, molim Vas! — Hvala lepo! — Nema na čemu!
+    ru: Садитесь, пожалуйста! — Большое спасибо! — Не за что!
+    alt_ru:
+      - 'Присаживайтесь, пожалуйста! — Спасибо большое! — Не за что!'
+  - id: s.ch02.l05.03
+    sr: Nema problema! Ovo je moja knjiga. Evo, izvolite! — Veliko hvala!
+    ru: Нет проблем! Это моя книга. Вот, пожалуйста! — Огромное спасибо!
+    alt_ru:
+      - 'Без проблем! Это моя книга. Вот, возьмите! — Большое спасибо!'
+  - id: s.ch02.l05.04
+    sr: Ovo je nov udžbenik, to nije udžbenik ruskog jezika, ovde učimo srpski!
+    ru: Это новый учебник, это не учебник русского языка, здесь мы учим сербский!
+    alt_sr:
+      - 'Ovo je novi udžbenik, to nije udžbenik ruskog jezika, ovde učimo srpski!'
+  - id: s.ch02.l05.05
+    sr: 'Srpski jezik nije baš težak: ova ćirilica je teška, ali je lepa!'
+    ru: 'Сербский язык не очень трудный: эта кириллица сложная, но красивая!'
+    alt_ru:
+      - 'Сербский язык не такой уж сложный: эта кириллица трудная, но красивая!'
+  - id: s.ch02.l05.06
+    sr: Mašo, da li si u Beogradu? — Jesam! — Odlično, idemo na kafu! Častim!
+    ru: Маша, ты в Белграде? — Да! — Отлично, идём на кофе! Угощаю!
+    alt_ru:
+      - 'Маша, ты в Белграде? — Да! — Отлично, пойдём пить кофе! Я угощаю!'
+
+names: [Ana, Mašo, Beograd, Beogradu, Vi, Vas]
+
+exercises:
+  - id: x.ch02.l05.01
+    type: fill_blank
+    sr: Ova ćirilica je baš ___, ali je lepa!
+    ru: Эта кириллица действительно трудная, но красивая!
+    options: [teška, težak, teško]
+    answer: teška
+    explain: 'В женском роде от «težak» беглое «a» выпадает, а звонкий «ž» перед глухим «k» оглушается в «š»: «teška»!'
+  - id: x.ch02.l05.02
+    type: fill_blank
+    sr: Evo, ___! — Veliko hvala! — Molim, i drugi put!
+    ru: Вот, возьмите, пожалуйста! — Большое спасибо! — Пожалуйста, обращайтесь ещё!
+    options: [izvolite, molim, sedite]
+    answer: izvolite
+    explain: 'Когда мы передаём человеку предмет (книгу, кофе, билет), по-сербски говорят «Izvolite!» (или на «ты» — «Izvoli!»).'
+  - id: x.ch02.l05.03
+    type: choose
+    prompt: Каким вежливым словом сербы переспрашивают, если не расслышали собеседника («Простите, что вы сказали?»)?
+    options: [Molim?, Izvolite?, Nema na čemu?]
+    answer: Molim?
+    explain: 'С вопросительной интонацией «Molim?» значит «Простите, что вы сказали?» (намного вежливее, чем «Šta?»).'
+  - id: x.ch02.l05.04
+    type: fill_blank
+    sr: Izvinite što kasnim! — Nema ___! Sedite, molim Vas.
+    ru: Извините, что опаздываю! — Нет проблем! Садитесь, пожалуйста.
+    options: [problema, čemu, put]
+    answer: problema
+    explain: 'На извинение отвечают «Nema problema!» (нет проблем), а на благодарность — «Nema na čemu!» (не за что).'

@@ -1,0 +1,125 @@
+id: ch01.l02
+title: Знакомство и местоимения
+
+words:
+  - id: w.ja
+    sr: ja
+    ru: я
+    pos: pron
+    emoji: 🙋
+  - id: w.ti
+    sr: ti
+    ru: ты
+    pos: pron
+    emoji: 👉
+  - id: w.on
+    sr: on
+    ru: он
+    pos: pron
+    gender: m
+    emoji: 👨
+  - id: w.ona
+    sr: ona
+    ru: она
+    pos: pron
+    gender: f
+    emoji: 👩
+  - id: w.mi
+    sr: mi
+    ru: мы
+    pos: pron
+    emoji: 👥
+    note: Как ударное местоимение значит «мы», а как безударная клитика (на 2-м месте, «drago mi je») — «мне».
+  - id: w.vi
+    sr: vi
+    ru: вы
+    pos: pron
+    emoji: 🤝
+    note: В вежливом обращении к одному человеку часто пишется с заглавной буквы — «Vi».
+  - id: w.zovem_se
+    sr: zovem se
+    ru: меня зовут
+    pos: phrase
+    emoji: 🪪
+    note: 'Буквально «зовусь». Без «ja» начинается с глагола: «Zovem se Maša», а с «ja» клитика «se» встаёт второй: «Ja se zovem Maša».'
+  - id: w.drago_mi_je
+    sr: drago mi je
+    ru: приятно познакомиться
+    alt_ru: [очень приятно, мне приятно]
+    pos: phrase
+    emoji: 😊
+
+sentences:
+  - id: s.ch01.l02.01
+    sr: Zdravo! Ja se zovem Maša. — Ja se zovem Bruno. Drago mi je!
+    ru: Привет! Меня зовут Маша. — Меня зовут Бруно. Приятно познакомиться!
+    alt_sr:
+      - Zdravo! Zovem se Maša. — Zovem se Bruno. Drago mi je!
+      - Zdravo! Ja se zovem Maša. — Zovem se Bruno. Drago mi je!
+    alt_ru:
+      - Привет! Меня зовут Маша. — Меня зовут Бруно. Очень приятно!
+  - id: s.ch01.l02.02
+    sr: Ćao! Ja sam Bruno, a ovo je Maša!
+    ru: Привет! Я Бруно, а это Маша!
+    alt_sr:
+      - 'Zdravo! Ja sam Bruno, a ovo je Maša!'
+    alt_ru:
+      - 'Чао! Я Бруно, а это Маша!'
+  - id: s.ch01.l02.03
+    sr: Dobar dan! Kako se Vi zovete? — Zovem se Nemanja Jović.
+    ru: Добрый день! Как вас зовут? — Меня зовут Неманья Йович.
+    alt_sr:
+      - Dobar dan! Kako se zovete? — Ja se zovem Nemanja Jović.
+      - Dobar dan! Kako se zovete? — Zovem se Nemanja Jović.
+    alt_ru:
+      - Здравствуйте! Как вас зовут? — Меня зовут Неманья Йович.
+  - id: s.ch01.l02.04
+    sr: Kako se ti zoveš? — Ja sam Majk, drago mi je!
+    ru: Как тебя зовут? — Я Майк, приятно познакомиться!
+    alt_sr:
+      - Kako se zoveš? — Ja sam Majk, drago mi je!
+      - Kako se ti zoveš? — Zovem se Majk, drago mi je!
+    alt_ru:
+      - Как тебя зовут? — Я Майк, очень приятно!
+  - id: s.ch01.l02.05
+    sr: On se zove Ivan, a ona se zove Maša.
+    ru: Его зовут Иван, а её зовут Маша.
+    alt_sr:
+      - 'On je Ivan, a ona je Maša.'
+  - id: s.ch01.l02.06
+    sr: Mi smo Bruno i Ivan, a vi ste Maša i Majk.
+    ru: Мы Бруно и Иван, а вы Маша и Майк.
+  - id: s.ch01.l02.07
+    sr: Dobrodošli! Hajde da se upoznamo!
+    ru: Добро пожаловать! Давайте познакомимся!
+
+names: [Maša, Bruno, Ivan, Majk, Nemanja, Jović, Vi]
+
+exercises:
+  - id: x.ch01.l02.01
+    type: fill_blank
+    sr: Ja ___ zovem Nemanja Jović.
+    ru: Меня зовут Неманья Йович.
+    options: [se, sam, mi]
+    answer: se
+    explain: 'В конструкции «Ja se zovem...» возвратная частица «se» ставится строго на второе место сразу после «Ja».'
+  - id: x.ch01.l02.02
+    type: fill_blank
+    sr: Kako se Vi ___? — Zovem se Maša.
+    ru: Как вас зовут? — Меня зовут Маша.
+    options: [zovete, zoveš, zove]
+    answer: zovete
+    explain: 'С местоимением «Vi» (вежливое «Вы» или мн. ч.) глагол имеет окончание -te: «Kako se zovete?».'
+  - id: x.ch01.l02.03
+    type: fill_blank
+    sr: Kako se zove studentkinja? — ___ se zove Maša.
+    ru: Как зовут студентку? — Её зовут Маша.
+    options: [Ona, On, Oni]
+    answer: Ona
+    explain: '«Studentkinja» (студентка) — женского рода, поэтому используется личное местоимение «ona».'
+  - id: x.ch01.l02.04
+    type: choose
+    prompt: Какой вариант порядка слов правильный в сербском языке?
+    options: [Zovem se Bruno., Se zovem Bruno., Ja zovem se Bruno.]
+    answer: Zovem se Bruno.
+    explain: 'Энклитика «se» обязана стоять на втором месте: либо «Zovem se Bruno», либо «Ja se zovem Bruno».'

@@ -1,0 +1,117 @@
+id: ch02.l03
+title: Глагол бити и отрицание
+
+words:
+  - id: w.nisam
+    sr: nisam
+    ru: я не
+    pos: verb
+    emoji: 🙅
+    note: 'Слитное отрицание 1-го л. ед. ч. (ja nisam). Ударное — может стоять в начале предложения!'
+  - id: w.nisi
+    sr: nisi
+    ru: ты не
+    pos: verb
+    emoji: 🚫
+    note: 'Слитное отрицание 2-го л. ед. ч. (ti nisi).'
+  - id: w.nije
+    sr: nije
+    ru: он не
+    alt_ru: [она не, это не, не]
+    pos: verb
+    emoji: ❌
+    note: 'Слитное отрицание 3-го л. ед. ч. (on / ona / ono nije).'
+  - id: w.nismo
+    sr: nismo
+    ru: мы не
+    pos: verb
+    emoji: 👥
+    note: 'Слитное отрицание 1-го л. мн. ч. (mi nismo).'
+  - id: w.niste
+    sr: niste
+    ru: вы не
+    pos: verb
+    emoji: ✋
+    note: 'Слитное отрицание 2-го л. мн. ч. и вежливого «Вы» (vi / Vi niste).'
+  - id: w.nisu
+    sr: nisu
+    ru: они не
+    pos: verb
+    emoji: 🚷
+    note: 'Слитное отрицание 3-го л. мн. ч. (oni / one / ona nisu).'
+  - id: w.politicar
+    sr: političar
+    ru: политик
+    pos: noun
+    gender: m
+    emoji: 🏛️
+  - id: w.novinarka
+    sr: novinarka
+    ru: журналистка
+    pos: noun
+    gender: f
+    emoji: 🎙️
+
+sentences:
+  - id: s.ch02.l03.01
+    sr: Ja nisam profesor, a ti nisi Rus.
+    ru: Я не профессор, а ты не русский.
+    alt_sr:
+      - Nisam profesor, a ti nisi Rus.
+      - Nisam profesor, a nisi ni ti Rus.
+  - id: s.ch02.l03.02
+    sr: On je političar, a ona je novinarka.
+    ru: Он политик, а она журналистка.
+  - id: s.ch02.l03.03
+    sr: On nije novinar i ona nije kuvarica.
+    ru: Он не журналист, и она не повар.
+    alt_ru: [Он не журналист и она не повариха.]
+  - id: s.ch02.l03.04
+    sr: Mi nismo profesori, mi smo studenti!
+    ru: Мы не профессора, мы студенты!
+    alt_sr:
+      - Nismo profesori, studenti smo!
+      - Nismo profesori, mi smo studenti!
+    alt_ru:
+      - 'Мы не преподаватели, мы студенты!'
+  - id: s.ch02.l03.05
+    sr: Vi niste Rusi, vi ste Srbi, a oni nisu novinari, oni su političari!
+    ru: Вы не русские, вы сербы, а они не журналисты, они политики!
+    alt_sr:
+      - 'Niste Rusi, vi ste Srbi, a oni nisu novinari, političari su!'
+  - id: s.ch02.l03.06
+    sr: Šta ste po zanimanju? — Ja sam penzioner, a moje pismo nije vaše.
+    ru: Кто вы по профессии? — Я пенсионер, а моё письмо не ваше.
+    alt_sr:
+      - 'Šta ste po zanimanju? — Penzioner sam, a moje pismo nije vaše.'
+
+names: [Rus, Rusi, Srbi]
+
+exercises:
+  - id: x.ch02.l03.01
+    type: fill_blank
+    sr: Mi ___ profesori, mi smo studenti.
+    ru: Мы не профессора, мы студенты.
+    options: [nismo, niste, nisu]
+    answer: nismo
+    explain: 'Отрицательная форма связки 1-го лица мн. ч. («ми») пишется слитно — «nismo».'
+  - id: x.ch02.l03.02
+    type: fill_blank
+    sr: One ___ studentkinje, a vi ste profesori.
+    ru: Они (девушки) студентки, а вы профессора.
+    options: [su, ste, smo]
+    answer: su
+    explain: 'В 3-м лице мн. числа для всех трёх родов (oni / one / ona) используется связка «su» (отрицание — «nisu»).'
+  - id: x.ch02.l03.03
+    type: fill_blank
+    sr: Ovo nije tvoje mesto, to ___ moje sveske!
+    ru: Это не твоё место, это не мои тетради!
+    options: [nisu, nije, nisam]
+    answer: nisu
+    explain: 'При именном сказуемом во мн. числе («moje sveske») связка согласуется во мн. числе: «to su / to nisu moje sveske».'
+  - id: x.ch02.l03.04
+    type: choose
+    prompt: Как правильно перевести «Они не иностранцы» (м. р.)?
+    options: [Oni nisu stranci., Oni ne su stranci., Oni nije stranci.]
+    answer: Oni nisu stranci.
+    explain: 'Отрицательные формы глагола «jesam» всегда слитные: nisam, nisi, nije, nismo, niste, nisu (раздельного «ne su» не существует!).'

@@ -1,0 +1,126 @@
+id: ch01.l01
+title: Приветствия и как дела
+
+words:
+  - id: w.dobar_dan
+    sr: dobar dan
+    ru: добрый день
+    alt_ru: [здравствуйте]
+    pos: phrase
+    emoji: ☀️
+    note: Самое частое дневное приветствие (до заката). «dan» — мужского рода, поэтому «dobar».
+  - id: w.dobro_jutro
+    sr: dobro jutro
+    ru: доброе утро
+    alt_ru: [с добрым утром]
+    pos: phrase
+    emoji: 🌅
+    note: «jutro» — среднего рода, поэтому «dobro jutro».
+  - id: w.dobro_vece
+    sr: dobro veče
+    ru: добрый вечер
+    pos: phrase
+    emoji: 🌆
+    note: Внимание — слово «veče» (вечер) в сербском среднего рода, поэтому «dobro veče»!
+  - id: w.zdravo
+    sr: zdravo
+    ru: привет
+    alt_ru: [здравствуй, пока]
+    pos: part
+    emoji: 👋
+    note: Говорят и при встрече, и при прощании.
+  - id: w.cao
+    sr: ćao
+    ru: чао
+    alt_ru: [приветик, пока]
+    pos: part
+    emoji: ✌️
+    note: Разговорное «привет» и «пока» (с очень мягким «ć»).
+  - id: w.dovidjenja
+    sr: doviđenja
+    ru: до свидания
+    pos: part
+    emoji: 🚪
+  - id: w.hvala
+    sr: hvala
+    ru: спасибо
+    alt_ru: [благодарю]
+    pos: part
+    emoji: 🙏
+    note: «Хвала» по-сербски значит «спасибо» («hvala lepo» — большое спасибо).
+  - id: w.prijatno
+    sr: prijatno
+    ru: всего доброго
+    alt_ru: [приятного аппетита, счастливо]
+    pos: adv
+    emoji: 😊
+    note: Универсальное пожелание при прощании и за столом («приятного аппетита»).
+
+sentences:
+  - id: s.ch01.l01.01
+    sr: Dobar dan! Kako ste? — Dobro sam, hvala! A Vi?
+    ru: Добрый день! Как вы? — У меня всё хорошо, спасибо! А вы?
+    alt_sr:
+      - Dobar dan! Kako ste? — Dobro, hvala! A Vi?
+      - Dobar dan! Kako ste? — Hvala, dobro sam! A Vi?
+    alt_ru:
+      - Добрый день! Как у вас дела? — Хорошо, спасибо! А у вас?
+      - Здравствуйте! Как вы? — Хорошо, спасибо! А вы?
+  - id: s.ch01.l01.02
+    sr: Dobro jutro, komšija! — Dobro jutro, komšinice!
+    ru: Доброе утро, сосед! — Доброе утро, соседка!
+    alt_ru:
+      - 'С добрым утром, сосед! — С добрым утром, соседка!'
+  - id: s.ch01.l01.03
+    sr: Zdravo! Kako si? — Evo, nije loše! A ti?
+    ru: Привет! Как дела? — Вот, неплохо! А ты?
+    alt_ru:
+      - 'Привет! Как ты? — Вот, неплохо! А у тебя?'
+      - 'Здравствуй! Как дела? — Неплохо! А ты?'
+  - id: s.ch01.l01.04
+    sr: Doviđenja! Prijatno!
+    ru: До свидания! Всего доброго!
+    alt_sr: [Prijatno! Doviđenja!]
+    alt_ru: [До свидания! Счастливо!]
+  - id: s.ch01.l01.05
+    sr: Dobro veče! Hvala lepo!
+    ru: Добрый вечер! Большое спасибо!
+    alt_ru: [Добрый вечер! Спасибо большое!]
+  - id: s.ch01.l01.06
+    sr: Ćao! Vidimo se! — Ćao!
+    ru: Пока! Увидимся! — Пока!
+    alt_sr: [Zdravo! Vidimo se! — Ćao!]
+    alt_ru:
+      - Чао! Увидимся! — Чао!
+      - Привет! Увидимся! — Пока!
+
+names: [Vi]
+
+exercises:
+  - id: x.ch01.l01.01
+    type: fill_blank
+    sr: ___ veče! Kako ste?
+    ru: Добрый вечер! Как у вас дела?
+    options: [Dobro, Dobar, Dobra]
+    answer: Dobro
+    explain: 'Слово «veče» (вечер) в сербском среднего рода, поэтому «Dobro veče», как и «Dobro jutro».'
+  - id: x.ch01.l01.02
+    type: fill_blank
+    sr: Dobar ___, koleginice! Kako ste?
+    ru: Добрый день, коллега! Как у вас дела?
+    options: [dan, jutro, veče]
+    answer: dan
+    explain: 'Прилагательное мужского рода «dobar» сочетается с существительным мужского рода «dan».'
+  - id: x.ch01.l01.03
+    type: fill_blank
+    sr: Zdravo! Kako ___? — Dobro sam, hvala!
+    ru: Привет! Как ты? — Хорошо, спасибо!
+    options: [si, ste, sam]
+    answer: si
+    explain: 'При неформальном обращении на «ты» используется связка 2-го лица ед. ч. «si»: «Kako si?».'
+  - id: x.ch01.l01.04
+    type: choose
+    prompt: Какие два слова одинаково уместны и при встрече («привет»), и при прощании («пока»)?
+    options: [Zdravo i ćao, Dobar dan i dobro jutro, Hvala i prijatno]
+    answer: Zdravo i ćao
+    explain: 'В сербском и «zdravo», и «ćao» говорят как при встрече, так и при прощании.'

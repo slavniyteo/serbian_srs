@@ -1,0 +1,123 @@
+id: ch03.l01
+title: Глаголы на -им и отрицание
+
+words:
+  - id: w.radim
+    sr: radim
+    alt_sr: [ja radim]
+    ru: работаю
+    alt_ru: [я работаю, делаю, я делаю]
+    pos: verb
+    emoji: 🛠️
+    note: 'Инфинитив «raditi» (делать / работать): radim, radiš, radi, radimo, radite, oni rade.'
+  - id: w.ucim
+    sr: učim
+    alt_sr: [ja učim]
+    ru: учу
+    alt_ru: [я учу, изучаю, учусь]
+    pos: verb
+    emoji: 📖
+    note: 'Инфинитив «učiti»: učim, učiš, uči, učimo, učite, oni uče (в 3-м л. мн. ч. окончание -e!).'
+  - id: w.dolazim
+    sr: dolazim
+    alt_sr: [ja dolazim]
+    ru: прихожу
+    alt_ru: [я прихожу, иду, уже иду]
+    pos: verb
+    emoji: 🚶
+    note: 'Инфинитив «dolaziti»: dolazim, dolaziš, dolazi, dolazimo, dolazite, oni dolaze.'
+  - id: w.sedim
+    sr: sedim
+    alt_sr: [ja sedim]
+    ru: сижу
+    alt_ru: [я сижу]
+    pos: verb
+    emoji: 🪑
+    note: 'Инфинитив на -eti («sedeti»), но спрягается на -im: sedim, sediš, sedi, sedimo, sedite, oni sede.'
+  - id: w.danas
+    sr: danas
+    ru: сегодня
+    pos: adv
+    emoji: 📅
+  - id: w.sada
+    sr: sada
+    alt_sr: [sad]
+    ru: сейчас
+    alt_ru: [теперь]
+    pos: adv
+    emoji: ⏱️
+  - id: w.nista
+    sr: ništa
+    ru: ничего
+    pos: pron
+    emoji: 🫥
+    note: 'Требует частицы «ne» перед глаголом (двойное отрицание, как в русском): «Ništa ne radim».'
+  - id: w.niko
+    sr: niko
+    ru: никто
+    pos: pron
+    emoji: 🚫
+    note: '«Neko nešto radi, a niko ništa ne radi» — Кто-то что-то делает, а никто ничего не делает.'
+
+sentences:
+  - id: s.ch03.l01.01
+    sr: Dobar dan! Danas je lepo vreme, zar ne? — Da, baš je lepo!
+    ru: Добрый день! Сегодня хорошая погода, не так ли? — Да, очень хорошая!
+    alt_ru:
+      - 'Добрый день! Сегодня прекрасная погода, правда? — Да, действительно хорошая!'
+  - id: s.ch03.l01.02
+    sr: Gde si, Ivane? Šta sada radiš? — Ništa ne radim!
+    ru: Где ты, Иван? Что ты сейчас делаешь? — Ничего не делаю!
+    alt_sr:
+      - 'Gde si, Ivane? Šta radiš sada? — Ja ništa ne radim!'
+    alt_ru:
+      - 'Где ты, Иван? Что сейчас делаешь? — Я ничего не делаю!'
+  - id: s.ch03.l01.03
+    sr: Ja sedim u kafiću, Ana i Maša sede ovde. — Evo, dolazim odmah!
+    ru: Я сижу в кафе, Ана и Маша сидят здесь. — Вот, уже иду сейчас же!
+    alt_sr:
+      - 'Sedim u kafiću, Ana i Maša sede ovde. — Evo, odmah dolazim!'
+    alt_ru:
+      - 'Я сижу в кафе, Ана и Маша сидят тут. — Вот, прихожу сразу!'
+  - id: s.ch03.l01.04
+    sr: Neko nešto radi, a niko ništa ne radi.
+    ru: Кто-то что-то делает, а никто ничего не делает.
+  - id: s.ch03.l01.05
+    sr: Da li učiš ruski? — Ne, ne učim ruski, ja učim srpski!
+    ru: Ты учишь русский? — Нет, я не учу русский, я учу сербский!
+    alt_sr:
+      - 'Da li učiš ruski? — Ne, ne učim ruski, učim srpski!'
+  - id: s.ch03.l01.06
+    sr: Oni svakog dana uče nove reči i ne kasne na čas.
+    ru: Они каждый день учат новые слова и не опаздывают на урок.
+
+names: [Ivane, Ana, Maša]
+
+exercises:
+  - id: x.ch03.l01.01
+    type: fill_blank
+    sr: Oni svakog dana ___ nove reči i ne kasne na čas.
+    ru: Они каждый день учат новые слова и не опаздывают на урок.
+    options: [uče, uču, učimo]
+    answer: uče
+    explain: 'У всех глаголов на -им в 3-м лице мн. числа («они») окончание -e: oni uče, rade, govore, kasne!'
+  - id: x.ch03.l01.02
+    type: fill_blank
+    sr: Niko ništa ___ radi.
+    ru: Никто ничего не делает.
+    options: [ne, nije, nisam]
+    answer: ne
+    explain: 'В сербском, как и в русском, обязательно двойное отрицание: с «niko» и «ništa» перед глаголом ставится «ne».'
+  - id: x.ch03.l01.03
+    type: fill_blank
+    sr: Halo, da li ste vi već u restoranu? Mi ___!
+    ru: Алло, вы уже в ресторане? Мы уже идём!
+    options: [dolazimo, dolaze, dolaziš]
+    answer: dolazimo
+    explain: 'В 1-м лице мн. числа («ми») у глаголов окончание -мо: «mi dolazimo».'
+  - id: x.ch03.l01.04
+    type: choose
+    prompt: Какая форма 3-го лица мн. числа («они говорят») правильная?
+    options: [oni govore, oni govoru, oni govoriju]
+    answer: oni govore
+    explain: 'Глагол «govoriti» относится к спряжению на -им (ja govorim), поэтому во мн. числе 3-го лица имеет окончание -e: «oni govore».'

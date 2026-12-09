@@ -1,0 +1,127 @@
+id: ch02.l04
+title: Страны и вопросы с бити
+
+words:
+  - id: w.zemlja
+    sr: zemlja
+    ru: страна
+    alt_ru: [земля]
+    pos: noun
+    gender: f
+    emoji: 🌍
+    note: 'Значит и «страна», и «земля» (мн. ч. — «zemlje»).'
+  - id: w.glavni_grad
+    sr: glavni grad
+    ru: столица
+    alt_ru: [главный город]
+    pos: phrase
+    emoji: 🏛️
+    note: 'Буквально «главный город» (не путай с «stolica» — это «стул»!).'
+  - id: w.prijatelj
+    sr: prijatelj
+    ru: приятель
+    alt_ru: [друг]
+    pos: noun
+    gender: m
+    emoji: 🤝
+    note: 'Мн. число — «prijatelji» (наравне с «drug → drugovi»).'
+  - id: w.jesam
+    sr: jesam
+    ru: да, я
+    alt_ru: [я есть, да]
+    pos: verb
+    emoji: ✅
+    note: 'Полная ударная форма 1-го л. ед. ч. Используется в кратком ответе «Да!» на вопрос о себе: «Da li si student? — Jesam!».'
+  - id: w.jeste
+    sr: jeste
+    ru: да, это так
+    alt_ru: [да, именно так]
+    pos: verb
+    emoji: 👍
+    note: 'Полная ударная форма 3-го л. ед. ч. («Da li je lepa? — Jeste!») и 2-го л. мн. ч. («Jeste li Vi profesor?»).'
+  - id: w.srbija
+    sr: Srbija
+    ru: Сербия
+    pos: noun
+    gender: f
+    emoji: 🇷🇸
+  - id: w.rusija
+    sr: Rusija
+    ru: Россия
+    pos: noun
+    gender: f
+    emoji: 🇷🇺
+  - id: w.francuska
+    sr: Francuska
+    ru: Франция
+    pos: noun
+    gender: f
+    emoji: 🇫🇷
+    note: 'Многие названия стран в сербском имеют форму прилагательного ж. р. на -ska / -čka: Francuska, Engleska, Nemačka.'
+
+sentences:
+  - id: s.ch02.l04.01
+    sr: Ovo je karta, a ovo je naša zemlja Srbija.
+    ru: Это карта, а это наша страна Сербия.
+  - id: s.ch02.l04.02
+    sr: Srbija nije mnogo velika zemlja, a njen glavni grad je Beograd.
+    ru: Сербия не очень большая страна, а её столица — Белград.
+  - id: s.ch02.l04.03
+    sr: Rusija je velika zemlja, a Francuska i Engleska su lepe zemlje.
+    ru: Россия — большая страна, а Франция и Англия — красивые страны.
+  - id: s.ch02.l04.04
+    sr: Da li si dobar đak? — Jesam! A ti, jesi li ti moj prijatelj?
+    ru: Ты хороший ученик? — Да! А ты, ты мой друг?
+    alt_sr:
+      - 'Jesi li dobar đak? — Jesam! A ti, da li si ti moj prijatelj?'
+    alt_ru:
+      - 'Ты хороший ученик? — Да! А ты, ты мой приятель?'
+  - id: s.ch02.l04.05
+    sr: Jeste li Vi profesor? — Nisam, ja sam student.
+    ru: Вы профессор? — Нет, я студент.
+    alt_sr:
+      - Da li ste Vi profesor? — Nisam, student sam.
+      - Da li ste Vi profesor? — Nisam, ja sam student.
+    alt_ru:
+      - 'Вы преподаватель? — Нет, я студент.'
+  - id: s.ch02.l04.06
+    sr: Je li Francuska lepa zemlja? — Jeste, baš je lepa!
+    ru: Франция красивая страна? — Да, очень красивая!
+    alt_sr:
+      - 'Da li je Francuska lepa zemlja? — Jeste, baš je lepa!'
+  - id: s.ch02.l04.07
+    sr: Da li smo prijatelji? — Jesmo!
+    ru: Мы друзья? — Да!
+    alt_sr: [Jesmo li prijatelji? — Jesmo!]
+    alt_ru: [Мы приятели? — Да!]
+
+names: [Srbija, Beograd, Rusija, Francuska, Engleska, Vi]
+
+exercises:
+  - id: x.ch02.l04.01
+    type: fill_blank
+    sr: Da li si u Beogradu? — ___!
+    ru: Ты в Белграде? — Да!
+    options: [Jesam, Sam, Jeste]
+    answer: Jesam
+    explain: 'В кратком ответе нельзя употреблять безударную клитику «sam» — используется полная форма 1-го лица «Jesam!».'
+  - id: x.ch02.l04.02
+    type: fill_blank
+    sr: ___ li to tvoja olovka? — Jeste!
+    ru: Это твой карандаш? — Да!
+    options: [Je, Jeste, Da]
+    answer: Je
+    explain: 'В вопросе 3-го лица ед. ч. без «da» перед частицей «li» ставится «Je»: «Je li to...?» (= «Da li je to...?»), а в кратком ответе — «Jeste».'
+  - id: x.ch02.l04.03
+    type: fill_blank
+    sr: ___ li Vi profesor? — Nisam, ja sam student.
+    ru: Вы профессор? — Нет, я студент.
+    options: [Jeste, Ste, Jesi]
+    answer: Jeste
+    explain: 'Вопрос на «Вы» без «da» начинается с полной формы «Jeste li Vi...?» (клитика «ste» не может стоять первой).'
+  - id: x.ch02.l04.04
+    type: choose
+    prompt: Как по-сербски называется «столица» (главный город страны)?
+    options: [glavni grad, stolica, zgrada]
+    answer: glavni grad
+    explain: '«Столица» по-сербски — «glavni grad» (или «prestonica»), а слово «stolica» значит «стул»!'

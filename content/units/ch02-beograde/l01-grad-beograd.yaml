@@ -1,0 +1,117 @@
+id: ch02.l01
+title: Прогулка по Белграду
+
+words:
+  - id: w.grad
+    sr: grad
+    ru: город
+    pos: noun
+    gender: m
+    emoji: 🏙️
+    note: 'Односложное слово мужского рода: мн. число с суффиксом -ов- — «gradovi».'
+  - id: w.ulica
+    sr: ulica
+    ru: улица
+    pos: noun
+    gender: f
+    emoji: 🛣️
+    note: 'Мн. число женского рода на -e: «ulice».'
+  - id: w.trg
+    sr: trg
+    ru: площадь
+    pos: noun
+    gender: m
+    emoji: 🏛️
+    note: 'Слоговое «r» читается чётко и несёт ударение. Мн. число — «trgovi» (Trg republike — Площадь Республики).'
+  - id: w.zgrada
+    sr: zgrada
+    ru: здание
+    pos: noun
+    gender: f
+    emoji: 🏢
+  - id: w.park
+    sr: park
+    ru: парк
+    pos: noun
+    gender: m
+    emoji: 🌳
+    note: 'Мн. число — «parkovi».'
+  - id: w.reka
+    sr: reka
+    ru: река
+    pos: noun
+    gender: f
+    emoji: 🌊
+    note: Белград стоит на слиянии двух рек — Савы и Дуная (Sava i Dunav).
+  - id: w.most
+    sr: most
+    ru: мост
+    pos: noun
+    gender: m
+    emoji: 🌉
+    note: 'Мн. число — «mostovi».'
+  - id: w.pozoriste
+    sr: pozorište
+    ru: театр
+    pos: noun
+    gender: n
+    emoji: 🎭
+    note: 'Средний род на -e; мн. число — «pozorišta» (Narodno pozorište — Национальный театр).'
+
+sentences:
+  - id: s.ch02.l01.01
+    sr: Taksi! Slobodno? Trg republike! — Izvolite!
+    ru: Такси! Свободно? Площадь Республики! — Пожалуйста!
+    alt_ru:
+      - 'Такси! Свободно? Площадь Республики! — Прошу!'
+  - id: s.ch02.l01.02
+    sr: Beograd je baš lep grad, nije baš običan grad!
+    ru: Белград очень красивый город, совсем не обычный город!
+    alt_ru:
+      - 'Белград действительно красивый город, не совсем обычный город!'
+  - id: s.ch02.l01.03
+    sr: Kako je lepa ova zgrada! Da li je to Narodno pozorište?
+    ru: Какое красивое это здание! Это Национальный театр?
+    alt_ru: [Как красиво это здание! Это Национальный театр?]
+  - id: s.ch02.l01.04
+    sr: Kako je divan ovaj stari park, kako su divni ulica i trg!
+    ru: Как прекрасен этот старый парк, как прекрасны улица и площадь!
+    alt_ru:
+      - 'Какой чудесный этот старый парк, какие чудесные улица и площадь!'
+  - id: s.ch02.l01.05
+    sr: Kako se zove ova reka — Sava ili Dunav? A ovaj most?
+    ru: Как называется эта река — Сава или Дунай? А этот мост?
+  - id: s.ch02.l01.06
+    sr: Da li je to Hram Svetog Save? — Da, jeste!
+    ru: Это Храм Святого Саввы? — Да!
+
+names: [Beograd, Sava, Dunav, Save, Svetog, Narodno]
+
+exercises:
+  - id: x.ch02.l01.01
+    type: fill_blank
+    sr: Kako je divan ___ stari park!
+    ru: Какой чудесный этот старый парк!
+    options: [ovaj, ova, ovo]
+    answer: ovaj
+    explain: 'Перед существительным мужского рода («park», «most», «grad») ставится указательное местоимение «ovaj».'
+  - id: x.ch02.l01.02
+    type: fill_blank
+    sr: Kako je lepa ___ zgrada!
+    ru: Какое красивое это здание!
+    options: [ova, ovaj, ovo]
+    answer: ova
+    explain: 'В сербском «zgrada» (здание) — женского рода, поэтому «ova lepa zgrada»!'
+  - id: x.ch02.l01.03
+    type: fill_blank
+    sr: Beograd je baš ___ grad!
+    ru: Белград очень красивый город!
+    options: [lep, lepa, lepo]
+    answer: lep
+    explain: '«Grad» — мужского рода, поэтому краткая форма прилагательного в именной части и определении — «lep».'
+  - id: x.ch02.l01.04
+    type: choose
+    prompt: Какое словосочетание со словом «театр» грамматически правильное?
+    options: [ovo pozorište, ovaj pozorište, ova pozorište]
+    answer: ovo pozorište
+    explain: '«Pozorište» (театр) — среднего рода на -e, поэтому требует местоимения среднего рода «ovo».'

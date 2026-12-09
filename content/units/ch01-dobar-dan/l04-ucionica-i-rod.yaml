@@ -1,0 +1,121 @@
+id: ch01.l04
+title: В аудитории и род слов
+
+words:
+  - id: w.ucionica
+    sr: učionica
+    ru: аудитория
+    alt_ru: [класс]
+    pos: noun
+    gender: f
+    emoji: 🏫
+  - id: w.knjiga
+    sr: knjiga
+    ru: книга
+    pos: noun
+    gender: f
+    emoji: 📖
+  - id: w.sveska
+    sr: sveska
+    ru: тетрадь
+    pos: noun
+    gender: f
+    emoji: 📓
+  - id: w.udzbenik
+    sr: udžbenik
+    ru: учебник
+    pos: noun
+    gender: m
+    emoji: 📚
+    note: Обрати внимание на букву «џ / dž» (твёрдое слитное «дж»).
+  - id: w.olovka
+    sr: olovka
+    ru: карандаш
+    alt_ru: [ручка]
+    pos: noun
+    gender: f
+    emoji: ✏️
+    note: '«Obična olovka» — простой карандаш, «hemijska olovka» — шариковая ручка.'
+  - id: w.sto
+    sr: sto
+    ru: стол
+    pos: noun
+    gender: m
+    emoji: 🪑
+    note: Оканчивается на -o, но это мужской род («мој сто»)! Не путай с числительным «сто».
+  - id: w.stolica
+    sr: stolica
+    ru: стул
+    pos: noun
+    gender: f
+    emoji: 🪑
+    note: Ложный друг — по-сербски «stolica» значит «стул» (женского рода!), а не «столица».
+  - id: w.torba
+    sr: torba
+    ru: сумка
+    pos: noun
+    gender: f
+    emoji: 👜
+
+sentences:
+  - id: s.ch01.l04.01
+    sr: Maša dolazi na čas. Šta je to? — To je učionica.
+    ru: Маша приходит на урок. Что это? — Это аудитория.
+    alt_ru: [Маша идёт на урок. Что это? — Это аудитория.]
+  - id: s.ch01.l04.02
+    sr: To je sto, a to je stolica.
+    ru: Это стол, а это стул.
+    alt_sr:
+      - 'Ovo je sto, a to je stolica.'
+    alt_ru:
+      - 'То стол, а то стул.'
+  - id: s.ch01.l04.03
+    sr: Ovo je sveska, a ovo je knjiga.
+    ru: Это тетрадь, а это книга.
+    alt_sr:
+      - 'Ovo je knjiga, a ovo je sveska.'
+  - id: s.ch01.l04.04
+    sr: Ovo je olovka, a ono je udžbenik.
+    ru: Вот это карандаш, а вон то — учебник.
+    alt_sr:
+      - 'Ovo je olovka, a to je udžbenik.'
+    alt_ru:
+      - 'Это карандаш, а вон то учебник.'
+      - 'Это ручка, а то учебник.'
+  - id: s.ch01.l04.05
+    sr: Ovo je moja torba. Da li je slobodno? — Slobodno je! Izvoli!
+    ru: Это моя сумка. Свободно? — Свободно! Пожалуйста!
+    alt_ru: [Это моя сумка. Тут свободно? — Свободно! Прошу!]
+  - id: s.ch01.l04.06
+    sr: A ko je to? Da li je to student ili profesor? — To je profesor!
+    ru: А кто это? Это студент или профессор? — Это профессор!
+
+names: [Maša]
+
+exercises:
+  - id: x.ch01.l04.01
+    type: fill_blank
+    sr: ___ je ovo? — Ovo je knjiga.
+    ru: Что это? — Это книга.
+    options: [Šta, Ko, Kako]
+    answer: Šta
+    explain: 'О неодушевлённых предметах спрашивают «Šta je ovo / to?», а о людях — «Ko je ovo / to?».'
+  - id: x.ch01.l04.02
+    type: choose
+    prompt: Какое местоимение соответствует по роду слову «sto» (стол)?
+    options: [on, ona, ono]
+    answer: on
+    explain: 'Хотя «sto» оканчивается на -o, это слово мужского рода (исторически из «stol»): «on» (moj sto).'
+  - id: x.ch01.l04.03
+    type: choose
+    prompt: Какое местоимение соответствует по роду словам «reč» (слово) и «stvar» (вещь)?
+    options: [ona, on, ono]
+    answer: ona
+    explain: 'Существительные «reč» и «stvar» оканчиваются на согласный, но относятся к женскому роду (ona).'
+  - id: x.ch01.l04.04
+    type: fill_blank
+    sr: '___ je daleko: to nije sto, ono je tabla!'
+    ru: 'Вон то далеко: это не стол, вон то — доска!'
+    options: [Ono, Ovo, Ko]
+    answer: Ono
+    explain: '«Ovo» указывает на предмет рядом с говорящим, «to» — рядом с собеседником, «ono» — далеко от обоих.'

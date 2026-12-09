@@ -1,0 +1,127 @@
+id: ch03.l02
+title: Языки и «думаю, что...»
+
+words:
+  - id: w.mislim
+    sr: mislim
+    alt_sr: [ja mislim]
+    ru: думаю
+    alt_ru: [я думаю, считаю]
+    pos: verb
+    emoji: 🤔
+    note: '«Mislim da...» — «Думаю, что...» (запятая перед «da» в сербском не ставится!).'
+  - id: w.zivim
+    sr: živim
+    alt_sr: [ja živim]
+    ru: живу
+    alt_ru: [я живу]
+    pos: verb
+    emoji: 🏠
+    note: 'Инфинитив на -eti («živeti»), спряжение на -im: živim, živiš, živi, živimo, živite, oni žive.'
+  - id: w.srpski
+    sr: srpski
+    ru: сербский
+    alt_ru: [по-сербски, сербский язык]
+    pos: adj
+    gender: m
+    emoji: 🇷🇸
+    note: 'Названия языков в сербском пишутся со строчной буквы и употребляются без предлога: «govorim srpski».'
+  - id: w.engleski
+    sr: engleski
+    ru: английский
+    alt_ru: [по-английски, английский язык]
+    pos: adj
+    gender: m
+    emoji: 🇬🇧
+  - id: w.ruski
+    sr: ruski
+    ru: русский язык
+    alt_ru: [по-русски, русский]
+    pos: adj
+    gender: m
+    emoji: 🇷🇺
+    note: 'Со строчной буквы «ruski» — прилагательное «русский / по-русски», а с заглавной «Rus» — существительное «русский (человек)».'
+  - id: w.lak
+    sr: lak
+    ru: лёгкий
+    alt_ru: [простой]
+    pos: adj
+    gender: m
+    emoji: 🪶
+    note: 'Антоним к «težak». Формы: lak (м. р.), laka (ж. р.), lako (ср. р. и наречие «легко»).'
+  - id: w.dovoljno
+    sr: dovoljno
+    ru: достаточно
+    alt_ru: [хватает]
+    pos: adv
+    emoji: 👌
+  - id: w.cimer
+    sr: cimer
+    ru: сосед по комнате
+    pos: noun
+    gender: m
+    emoji: 🛏️
+    note: 'В студенческом общежитии, хостеле или съёмной квартире (мн. ч. — «cimeri»).'
+
+sentences:
+  - id: s.ch03.l02.01
+    sr: 'Živim u hostelu: on je moj cimer, a moji cimeri su stranci i govore engleski.'
+    ru: 'Я живу в хостеле: он мой сосед по комнате, а мои соседи иностранцы и говорят по-английски.'
+    alt_sr:
+      - 'Ja živim u hostelu: on je moj cimer, a moji cimeri su stranci i govore engleski.'
+  - id: s.ch03.l02.02
+    sr: Da li govorite srpski? — Govorim srpski, ali vrlo malo.
+    ru: Вы говорите по-сербски? — Я говорю по-сербски, но очень мало.
+    alt_sr:
+      - 'Govorite li srpski? — Ja govorim srpski, ali vrlo malo.'
+  - id: s.ch03.l02.03
+    sr: Dobro govorim ruski i engleski, ali ne govorim kineski.
+    ru: Я хорошо говорю по-русски и по-английски, но не говорю по-китайски.
+    alt_sr:
+      - 'Ja dobro govorim ruski i engleski, ali ne govorim kineski.'
+  - id: s.ch03.l02.04
+    sr: Ja mislim da ne učim dovoljno.
+    ru: Я думаю, что учусь недостаточно.
+    alt_sr: [Mislim da ne učim dovoljno.]
+    alt_ru: [Думаю, что я недостаточно учу.]
+  - id: s.ch03.l02.05
+    sr: Mislim da Bruno, Maša i Majk dobro govore srpski!
+    ru: Думаю, что Бруно, Маша и Майк хорошо говорят по-сербски!
+    alt_sr:
+      - 'Ja mislim da Bruno, Maša i Majk dobro govore srpski!'
+  - id: s.ch03.l02.06
+    sr: Srpski jezik nije lak, svi mi mislimo da je težak!
+    ru: Сербский язык не лёгкий, мы все думаем, что он трудный!
+    alt_ru:
+      - 'Сербский язык непростой, все мы считаем, что он сложный!'
+
+names: [Bruno, Maša, Majk]
+
+exercises:
+  - id: x.ch03.l02.01
+    type: fill_blank
+    sr: Ivan ___ i radi u Beogradu.
+    ru: Иван живёт и работает в Белграде.
+    options: [živi, žive, živim]
+    answer: živi
+    explain: 'В 3-м лице ед. числа (on / Ivan) глагол «živeti» имеет форму «živi», а «žive» — это мн. число («oni žive»).'
+  - id: x.ch03.l02.02
+    type: fill_blank
+    sr: Moji drugovi ___ da ne govore dobro srpski.
+    ru: Мои друзья думают, что плохо говорят по-сербски.
+    options: [misle, misli, mislimo]
+    answer: misle
+    explain: 'Подлежащее во мн. числе («moji drugovi» = они) требует окончания 3-го л. мн. ч. -e: «misle».'
+  - id: x.ch03.l02.03
+    type: fill_blank
+    sr: Mislim ___ je srpski jezik baš lep!
+    ru: Думаю, что сербский язык очень красивый!
+    options: [da, što, šta]
+    answer: da
+    explain: 'После глаголов мнения и речи («mislim», «kažem») изъяснительное придаточное вводится союзом «da» («думаю, что...»).'
+  - id: x.ch03.l02.04
+    type: choose
+    prompt: Как правильно сказать «Я говорю по-английски»?
+    options: [Govorim engleski., Govorim na engleskom., Govorim Engleski.]
+    answer: Govorim engleski.
+    explain: 'В сербском названия языков пишутся со строчной буквы и ставятся после «govoriti» без предлога: «Govorim engleski».'

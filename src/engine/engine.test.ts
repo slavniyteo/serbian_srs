@@ -122,25 +122,27 @@ describe('distractors property tests', () => {
 describe('lesson generator invariants', () => {
   const allLessons = course.units.flatMap((u) => u.lessons);
 
-  it('is deterministic for a fixed seed and satisfies length, touch, and spacing rules on every starter lesson', () => {
+  it('is deterministic for a fixed seed and satisfies length, touch, and spacing rules on every course lesson', () => {
     for (const lesson of allLessons) {
-      const a = generateLessonExercises({ lesson, level: 0, rng: createRng(42) });
-      const b = generateLessonExercises({ lesson, level: 0, rng: createRng(42) });
-      expect(a).toEqual(b);
+      for (const seed of [1, 7, 42, 137, 999]) {
+        const a = generateLessonExercises({ lesson, level: 0, rng: createRng(seed) });
+        const b = generateLessonExercises({ lesson, level: 0, rng: createRng(seed) });
+        expect(a).toEqual(b);
 
-      expect(a.length).toBeGreaterThanOrEqual(12);
-      expect(a.length).toBeLessThanOrEqual(16);
+        expect(a.length).toBeGreaterThanOrEqual(12);
+        expect(a.length).toBeLessThanOrEqual(16);
 
-      // Every new word has >= 2 touches
-      for (const w of lesson.words) {
-        const count = a.filter((ex) => ex.itemIds.includes(w.id)).length;
-        expect(count, `word ${w.id} in ${lesson.id}`).toBeGreaterThanOrEqual(2);
-      }
+        // Every new word has >= 2 touches
+        for (const w of lesson.words) {
+          const count = a.filter((ex) => ex.itemIds.includes(w.id)).length;
+          expect(count, `word ${w.id} in ${lesson.id} (seed=${seed})`).toBeGreaterThanOrEqual(2);
+        }
 
-      // No more than 2 consecutive exercises of the same kind
-      for (let i = 2; i < a.length; i++) {
-        const sameThree = a[i]!.kind === a[i - 1]!.kind && a[i]!.kind === a[i - 2]!.kind;
-        expect(sameThree, `triple kind at ${i} in ${lesson.id}`).toBe(false);
+        // No more than 2 consecutive exercises of the same kind
+        for (let i = 2; i < a.length; i++) {
+          const sameThree = a[i]!.kind === a[i - 1]!.kind && a[i]!.kind === a[i - 2]!.kind;
+          expect(sameThree, `triple kind at ${i} in ${lesson.id} (seed=${seed})`).toBe(false);
+        }
       }
 
       // Repeat mode (level >= 1) omits `intro`

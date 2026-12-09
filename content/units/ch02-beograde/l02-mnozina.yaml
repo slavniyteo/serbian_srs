@@ -1,0 +1,121 @@
+id: ch02.l02
+title: Множественное число
+
+words:
+  - id: w.restoran
+    sr: restoran
+    ru: ресторан
+    pos: noun
+    gender: m
+    emoji: 🍽️
+    note: 'Многосложное м. р.: мн. число — «restorani».'
+  - id: w.muzej
+    sr: muzej
+    ru: музей
+    pos: noun
+    gender: m
+    emoji: 🖼️
+    note: 'Мн. число — «muzeji».'
+  - id: w.crkva
+    sr: crkva
+    ru: церковь
+    pos: noun
+    gender: f
+    emoji: ⛪
+    note: 'Слоговое «r»! Мн. число ж. р. — «crkve».'
+  - id: w.turista
+    sr: turista
+    ru: турист
+    pos: noun
+    gender: m
+    emoji: 📸
+    note: 'Мужской род на -a; во мн. числе окончание -i: «turisti».'
+  - id: w.stranac
+    sr: stranac
+    ru: иностранец
+    pos: noun
+    gender: m
+    emoji: 🌍
+    note: 'Во мн. числе беглое «a» выпадает: «stranac → stranci».'
+  - id: w.djak
+    sr: đak
+    ru: ученик
+    alt_ru: [школьник]
+    pos: noun
+    gender: m
+    emoji: 🎒
+    note: 'Перед окончанием мн. ч. -i происходит чередование k → c (и без -ov-!): «đak → đaci».'
+  - id: w.covek
+    sr: čovek
+    ru: человек
+    pos: noun
+    gender: m
+    emoji: 🧑
+    note: 'Особая форма множественного числа (как и в русском): «čovek → ljudi» (люди).'
+  - id: w.stvar
+    sr: stvar
+    ru: вещь
+    pos: noun
+    gender: f
+    emoji: 📦
+    note: 'Женский род на согласный! Ед. ч.: «moja stvar», мн. ч.: «moje stvari».'
+
+sentences:
+  - id: s.ch02.l02.01
+    sr: Ovo je lep muzej, ovo je stara crkva, a to je dobar restoran.
+    ru: Это красивый музей, это старая церковь, а то хороший ресторан.
+  - id: s.ch02.l02.02
+    sr: Beograd — to su lepe zgrade i parkovi, ulice i trgovi, pozorišta i muzeji!
+    ru: Белград — это красивые здания и парки, улицы и площади, театры и музеи!
+  - id: s.ch02.l02.03
+    sr: A restorani i kafane? — Naravno! On je turista, a ovde su i drugi turisti!
+    ru: А рестораны и кафаны? — Конечно! Он турист, а здесь есть и другие туристы!
+  - id: s.ch02.l02.04
+    sr: Ja sam stranac, moji drugovi su studenti i oni su stranci.
+    ru: Я иностранец, мои друзья — студенты, и они иностранцы.
+    alt_sr:
+      - 'Stranac sam, moji drugovi su studenti i oni su stranci.'
+    alt_ru:
+      - 'Я иностранец, мои друзья студенты и они иностранцы.'
+  - id: s.ch02.l02.05
+    sr: Naš profesor je divan čovek! Ja sam dobar đak i mi smo dobri đaci.
+    ru: Наш профессор — чудесный человек! Я хороший ученик, и мы хорошие ученики.
+    alt_ru:
+      - 'Наш преподаватель — прекрасный человек! Я хороший ученик и мы хорошие ученики.'
+  - id: s.ch02.l02.06
+    sr: Ovo je moja stvar, a to su moje sveske, vaše stvari i tvoji udžbenici.
+    ru: Это моя вещь, а то мои тетради, ваши вещи и твои учебники.
+  - id: s.ch02.l02.07
+    sr: Ovde su dobri ljudi i ovo su naša mesta!
+    ru: Здесь хорошие люди, и это наши места!
+
+names: [Beograd]
+
+exercises:
+  - id: x.ch02.l02.01
+    type: fill_blank
+    sr: Beograd — to su lepe zgrade, ___ i trgovi.
+    ru: Белград — это красивые здания, парки и площади.
+    options: [parkovi, parki, parke]
+    answer: parkovi
+    explain: 'Большинство односложных существительных м. р. образуют мн. число с суффиксом -ov-/-ev-: «park → parkovi», «grad → gradovi».'
+  - id: x.ch02.l02.02
+    type: fill_blank
+    sr: Ja sam dobar đak, a mi smo dobri ___.
+    ru: Я хороший ученик, а мы хорошие ученики.
+    options: [đaci, đaki, đakovi]
+    answer: đaci
+    explain: 'Слово «đak» не принимает -ov-, а перед -i звук «k» чередуется с «c»: «đak → đaci» (так же «udžbenik → udžbenici»).'
+  - id: x.ch02.l02.03
+    type: fill_blank
+    sr: Ovo su ___ stvari i moje sveske.
+    ru: Это ваши вещи и мои тетради.
+    options: [vaše, vaši, vaša]
+    answer: vaše
+    explain: '«Stvar» — женского рода (мн. ч. «stvari»), поэтому притяжательное местоимение во мн. числе имеет женскую форму на -e: «vaše stvari».'
+  - id: x.ch02.l02.04
+    type: choose
+    prompt: Как образуется множественное число от слова «ime» (имя)?
+    options: [imena, ima, imeni]
+    answer: imena
+    explain: 'Существительные среднего рода «ime» и «prezime» во мн. числе наращивают основу на -n-: «imena», «prezimena».'

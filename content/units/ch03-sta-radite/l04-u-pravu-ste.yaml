@@ -1,0 +1,118 @@
+id: ch03.l04
+title: Вы правы! Спор и порядок слов
+
+words:
+  - id: w.u_pravu
+    sr: u pravu
+    ru: прав
+    alt_ru: [правы, права]
+    pos: phrase
+    emoji: 🎯
+    note: 'Не изменяется по родам и числам! Лицо показывает связка: «Ti si u pravu / U pravu si!», «Vi ste u pravu / U pravu ste!», «Niste u pravu!».'
+  - id: w.tacno
+    sr: tačno
+    ru: верно
+    alt_ru: [точно, правильно]
+    pos: adv
+    emoji: ✅
+    note: 'Антоним — «netačno» (неверно) или «nije tačno» (это не так).'
+  - id: w.mozda
+    sr: možda
+    ru: может быть
+    alt_ru: [возможно, наверное]
+    pos: adv
+    emoji: 🤷
+  - id: w.mlad
+    sr: mlad
+    ru: молодой
+    pos: adj
+    gender: m
+    emoji: 🌱
+    note: 'Формы: mlad (м. р.), mlada (ж. р.), mlado (ср. р.), mladi (мн. ч. м. р.).'
+  - id: w.uvek
+    sr: uvek
+    ru: всегда
+    pos: adv
+    emoji: ♾️
+  - id: w.nikad
+    sr: nikad
+    alt_sr: [nikada]
+    ru: никогда
+    pos: adv
+    emoji: 🚫
+    note: 'Как и «ništa» / «niko», требует «ne» перед глаголом: «On nikad ne kasni».'
+  - id: w.na_vreme
+    sr: na vreme
+    ru: вовремя
+    pos: phrase
+    emoji: ⌚
+  - id: w.zauzet
+    sr: zauzet
+    ru: занят
+    alt_ru: [занятой]
+    pos: adj
+    gender: m
+    emoji: 📋
+    note: 'О человеке и о месте: zauzet (м. р.), zauzeta (ж. р.), zauzeto (ср. р., «mesto je zauzeto»).'
+
+sentences:
+  - id: s.ch03.l04.01
+    sr: Vi ste u pravu! Tako je, to je tačno!
+    ru: Вы правы! Так и есть, это верно!
+    alt_sr:
+      - 'U pravu ste! Tako je, tačno je!'
+    alt_ru:
+      - 'Вы правы! Это так, совершенно верно!'
+  - id: s.ch03.l04.02
+    sr: Mislim da niste u pravu! Nije tako, to je netačno.
+    ru: Думаю, что вы не правы! Это не так, это неверно.
+    alt_sr:
+      - 'Ja mislim da niste u pravu! Nije tako, to nije tačno.'
+  - id: s.ch03.l04.03
+    sr: Možda je on zauzet, a i Maša je sada zauzeta.
+    ru: Может быть, он занят, да и Маша сейчас занята.
+    alt_ru:
+      - 'Возможно, он занят, и Маша тоже сейчас занята.'
+  - id: s.ch03.l04.04
+    sr: Nemanja je mlad, ali veoma dobar profesor!
+    ru: Неманья молодой, но очень хороший профессор!
+    alt_ru:
+      - 'Неманья молодой, но очень хороший преподаватель!'
+  - id: s.ch03.l04.05
+    sr: On voli da radi i nikad ne kasni na čas, uvek dolazi na vreme.
+    ru: Он любит работать и никогда не опаздывает на урок, всегда приходит вовремя.
+  - id: s.ch03.l04.06
+    sr: Mislim da smo dobri studenti!
+    ru: Думаю, что мы хорошие студенты!
+    alt_sr: [Ja mislim da smo mi dobri studenti!]
+
+names: [Maša, Nemanja, Vi]
+
+exercises:
+  - id: x.ch03.l04.01
+    type: fill_blank
+    sr: U pravu ___! Tako je!
+    ru: Вы правы! Так и есть!
+    options: [ste, vi, jeste]
+    answer: ste
+    explain: 'Без местоимения «Vi» предложная группа «U pravu» занимает первую позицию, а энклитика «ste» встаёт строго второй: «U pravu ste!».'
+  - id: x.ch03.l04.02
+    type: fill_blank
+    sr: Mislim da ___ dobri studenti!
+    ru: Думаю, что мы хорошие студенты!
+    options: [smo, mi, jesmo]
+    answer: smo
+    explain: 'В придаточном предложении энклитика «smo» ставится сразу после союза «da»: «Mislim da smo dobri studenti».'
+  - id: x.ch03.l04.03
+    type: fill_blank
+    sr: Nemanja ___ ne kasni na čas, uvek dolazi na vreme.
+    ru: Неманья никогда не опаздывает на урок, всегда приходит вовремя.
+    options: [nikad, uvek, ništa]
+    answer: nikad
+    explain: '«Nikad ne kasni» — двойное отрицание «никогда не опаздывает».'
+  - id: x.ch03.l04.04
+    type: choose
+    prompt: Какой порядок слов в предложении «Сегодня хорошая погода» правильный (из упр. 3.5б)?
+    options: [Danas je lepo vreme., Je danas lepo vreme., Danas lepo vreme je.]
+    answer: Danas je lepo vreme.
+    explain: 'Энклитика «je» не может стоять в начале предложения и занимает второе место после «Danas»: «Danas je lepo vreme».'
